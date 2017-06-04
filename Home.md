@@ -1,1 +1,2 @@
-Welcome to the FlyCasual wiki!
+Documentation:
+* [[Upgrades|Upgrades]]
