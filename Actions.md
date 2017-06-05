@@ -16,4 +16,4 @@ Method "ActionEffect"
 * Here thrown dices are modified
 
 Method "IsActionEffectAvailable"
-* returns "true" if action effect can be used now (For example, "Evade" token can be used only during defence)
+* Returns "true" if action effect can be used now (For example, "Evade" token can be used only during defence)
