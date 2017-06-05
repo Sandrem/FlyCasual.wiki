@@ -12,6 +12,6 @@ Method "AttachToShip" is called when upgrade is installed in ship during battle 
 * Here all "subscibe to event" should be created.
 
 To add new action:
-* Create new ActionsList.GenericAction
+* Create new [[ActionsList.GenericAction|Actions]]
 * On "host.AfterAvailableActionListIsBuilt" add this action to list of available actions
 (Example: Marksmanship)
