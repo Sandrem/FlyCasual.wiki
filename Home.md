@@ -1,3 +1,3 @@
 Documentation:
-* [[Upgrades|Upgrades]]
 * [[Actions|Actions]]
+* [[Upgrades|Upgrades]]
