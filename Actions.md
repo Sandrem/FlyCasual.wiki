@@ -4,6 +4,9 @@ Fields:
 * Name - is used in "Perform action" window
 * EffectName - is used in "Apply dice modifications" window
 * flag "IsCritCancelAction" - is used by actions listed on Critical Hit cards
+* ImageUrl - path to tooltip image (is used for actions from cards)
+* flag "IsSpendFocus" - for restrictions (Carnor Jax)
+* flag "IsReroll" - for restrictions (Dark Curse)
 
 Method "ActionTake"
 * Called when action is selected in "Perform action" window
