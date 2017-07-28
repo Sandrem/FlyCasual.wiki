@@ -17,12 +17,11 @@ When player commands to perform maneuver, following steps are performed:
 * "GetResults" finds last ship position that doesn't bump into ship and saved progress of maneuver execution before bump. Also is stores any bumps and asteroid hits.
 * Turns on ship stand collider
 * Destroys temporary invisible ship stands
-* Launchs actual ship movement animation
-* "LaunchShipMovement" saved to the ship information aboul bumps and asteroid hits, plays sound of ship flight, sets progress of maneuver to last successfull position
+5. "LaunchShipMovement" saves to the ship information aboul bumps and asteroid hits, plays sound of ship flight, sets progress of maneuver to last successfull position
 * flag "isMoving" is set to true
-* During each frame "UpdateMovementExecution" of assigned maneuver is called, where position and angle of ship stand is changed. Then "CheckFinish" is called.
+6. During each frame "UpdateMovementExecution" of assigned maneuver is called, where position and angle of ship stand is changed. Then "CheckFinish" is called.
 * "CheckFinish" finishs movement if progress of movement is reached progress to last successfull position. "FinishMovement" is called.
-* "FinishMovement" turns off flag "isMoving" to stop movement animation.
+7. "FinishMovement" turns off flag "isMoving" to stop movement animation.
 * Movement template is returned to default place.
 * "FinishMovement" coroutine is started.
 * Ship's rotation helpers objects's rotation is restored.
