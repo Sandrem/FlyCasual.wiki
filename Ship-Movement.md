@@ -28,5 +28,4 @@ When player commands to perform maneuver, following steps are performed:
 * Ship's event OnMovementExecuted is called (Check of stress, koiogran turn execution).
 * Ship's event OnMovementFinish is called (Check of asteroid damage).
 * Ship's event OnPositionFinishis called (Check of leaving the board).
-* Ship's flag "IsAttackPerformed" is set to false.
 8. Subphase "MovementExecutionSubPhase" is ended.
