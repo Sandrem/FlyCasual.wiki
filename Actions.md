@@ -1,3 +1,5 @@
+(for version 1.0.0)
+
 New action should be created as child of class "ActionsList.GenericAction"
 
 Fields:
