@@ -1,3 +1,5 @@
+(for version 1.0.0)
+
 When player commands to perform maneuver, following steps are performed:
 
 1. Temporary subphase "SubPhases.MovementExecutionSubPhase" is started.
