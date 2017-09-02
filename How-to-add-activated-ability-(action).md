@@ -2,10 +2,11 @@
 
 R2-F2 is used as example
 
-1. New [[Action|Actions]] is created.
+1. New [[Action|Actions]] is created - R2F2Action.
 2. In "AttachToShip" we subscribe to Host's AfterGenerateAvailableActionsList event
-3. We create new 
-"R2D2PlanRegenShield" - we check are conditions are correct (maneuver color is green, shiels are not at maximum value) and register trigger.
-Trigger has name "R2-D2: Regen Shield", owner of decision is set to ship's owner, EventHandler is set.
-When Triggers.ResolveTriggers is called, if this trigger is only one was registered for player, then it will be automaticaly resolved. Otherwise, window "Select order of triggers" will be shown.
-"R2D2RegenShield" is called - Host tries to regenerate 1 shield, gives feedback if success. When everything is done, "Triggers.FinishTrigger" is called.
+3. In "R2F2AddAction" we create new instance of our new action and call host's "AddAvailableAction" to add or action to list of available actions. If ship is stressed or this action was already performed by ship, it will not be added to list of available actions. 
+
+R2F2Action:
+1. Initialized (name is set)
+2. In "ActionTake":
+   1.  changes ability of player's current ship
