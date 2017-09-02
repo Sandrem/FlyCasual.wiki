@@ -10,3 +10,6 @@ Creation of new content:
 * [[Critical Hit Cards]]
 * [[Tokens]]
 * [[Upgrades]]
+
+Tools:
+* [[Decision SubPhase]]
