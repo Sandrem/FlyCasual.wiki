@@ -13,3 +13,4 @@ Creation of new content:
 
 Tools:
 * [[Decision SubPhase]]
+* [[Select Ship SubPhase]]
