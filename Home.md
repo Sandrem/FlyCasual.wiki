@@ -12,6 +12,7 @@ Creation of new content:
 * [[Upgrades]]
 
 Tools:
+* [[Combat Information]]
 * [[Decision SubPhase]]
 * [[Select Ship SubPhase]]
 * [[Triggers]]
