@@ -1,5 +1,8 @@
 Documentation:
 
+(NEW DOCUMENTATION)
+
+(OLD DOCUMENTATION)
 Game:
 * [[Ship Movement|Ship Movement]]
 
