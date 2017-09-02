@@ -26,3 +26,8 @@ Trigger can have additional parameters:
 
 # How to finish a trigger
 Call "Triggers.FinishTrigger"
+
+# When I must use triggers and when only events are enough
+If interaction is required (decision must be taken by player, ship must be selected) - triggers must be used.
+If change can cause resolution of another triggers (for example, "assign token" can resolve ability "when token is assigned") - triggers must be used.
+If ability only subscrives to event or changes info in UI - this can be left as only event.
