@@ -12,7 +12,7 @@ LukeSkywalkerAction:
    2. IsTurnsOneFocusIntoSuccess is set for AI
 2. This ability is not activated as action, to "ActionTake" is not used.
 3. In "IsActionEffectAvailable" we check if this dice modification can be used:
-   1. It can be used if Combat's step is "Defence"
+   1. It can be used if [[Combat's step|Combat Information]] is "Defence"
 4. In "ActionEffect":
    1. Take combat's current dices and change one focus to one success (for defence dices this is evade side)
    2. When everything is done, "callBack" is called.
