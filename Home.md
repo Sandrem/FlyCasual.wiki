@@ -14,5 +14,6 @@ Creation of new content:
 Tools:
 * [[Combat Information]]
 * [[Decision SubPhase]]
+* [[Dice Check SubPhase]]
 * [[Select Ship SubPhase]]
 * [[Triggers]]
