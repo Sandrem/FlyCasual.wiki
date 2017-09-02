@@ -1,0 +1,11 @@
+Static class Combat has following information:
+
+* DiceRollAttack - result of attack dices, available during defence too
+* DiceRollDefence - result of defence dices
+* CurentDiceRoll - result of current dices
+* IsObstructed - is attack obstructed by obstacle (asteroid)
+* AttackStep - Attack, Defence, None
+* Attacker
+* Defender
+* ChosenWeapon - for primary weapon this is instance of Ship.PrimaryWeaponClass
+* ShotInfo - instance of ShipShotDistanceInformation, information about range and arcs
