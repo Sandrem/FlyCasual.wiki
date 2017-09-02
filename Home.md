@@ -3,6 +3,7 @@ Documentation:
 Examples
 * [[How to add triggered ability]]
 * [[How to add activated ability (action)]]
+* [[How to add activated ability (dice modification effect)]]
 
 Creation of new content:
 * [[Actions]]
