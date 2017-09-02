@@ -9,6 +9,7 @@ Override "Prepare" method:
 * For each available decision call "AddDecision(DisplayedName, MethodToCall)"
 * You can add image tooltips for decisions by calling "AddTooltip(DisplayedNameOfDecision>, UrlToImage)"
 * Set "defaultDecision" to one of the values - it will be used by AI.
+* Set "DecisionOwner" (by default this is current player)
 
 When decision is taken and everything is done:
 * Call "Phases.FinishSubphase" for this phase's type
