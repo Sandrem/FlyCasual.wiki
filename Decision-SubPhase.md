@@ -1,6 +1,6 @@
 (Version 0.1.2)
 
-If player must make a decision, this subphase is used.
+If player must take a decision, this subphase is used.
 
 Create a subphase as child of "SubPhases.DecisionSubPhase"
 
