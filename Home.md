@@ -1,6 +1,8 @@
 Documentation:
 
 (NEW DOCUMENTATION)
+Creation of new content:
+* [[Upgrades|Upgrades]]
 
 (OLD DOCUMENTATION)
 
@@ -11,4 +13,3 @@ Creation of new objects:
 * [[Actions|Actions]]
 * [[Critical Hit Cards|Critical Hit Cards]]
 * [[Tokens|Tokens]]
-* [[Upgrades|Upgrades]]
