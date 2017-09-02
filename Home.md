@@ -1,10 +1,10 @@
 Documentation:
 
 Examples
-* [[How to add triggered abbility]]
+* [[How to add triggered ability]]
 
 Creation of new content:
-* [[Actions|Actions]]
-* [[Critical Hit Cards|Critical Hit Cards]]
-* [[Tokens|Tokens]]
-* [[Upgrades|Upgrades]]
+* [[Actions]]
+* [[Critical Hit Cards]]
+* [[Tokens]]
+* [[Upgrades]]
