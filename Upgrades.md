@@ -1,3 +1,5 @@
+(For version 0.1.2)
+
 New upgrade is created as child of class "Upgrade.GenericUpgrade" or as child of "Upgrade.GenericSecondaryWeapon"
 
 For squad builder only constructor of upgrade is called.
