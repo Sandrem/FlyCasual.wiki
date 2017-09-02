@@ -9,7 +9,7 @@ Fields:
 * ImageUrl - path to image of critical hit card. 
 
 Method "AssignCrit"
-* Called to assign facup damage card to a ship
+* Called to assign faceup damage card to a ship
 
 Method "ApplyEffect"
 * Called when critical hit card is applied to the ship
@@ -17,4 +17,4 @@ Method "ApplyEffect"
 * Critical hit [tokens](Tokens) are assigned here
 
 Method "DiscardEffect"
-* Called when critical hit card is flipped and lose it's effect
+* Called when critical hit card is flipped and loses it's effect
