@@ -76,8 +76,8 @@ The properties of the texture file are as follows:
 * **File Extension**: .jpg
 * **File Name**: Spaces replaced with underscores
 * **Resolution**: 
-** **Small Base**: 438 x 517
-** **Large Base**: 858 x 953
+  * **Small Base**: 438 x 517
+  * **Large Base**: 858 x 953
 
 The directory the texture can be found is:
 *Assets/Resources/ShipStandInsert/*
