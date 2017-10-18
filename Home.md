@@ -1,19 +1,10 @@
-Documentation:
+# Fly Casual Wiki
+Welcome to the Fly Casual Wiki.  The information in this wiki is organized into two sections: Player Support & Developer Support.
 
-Examples
-* [[How to add triggered ability]]
-* [[How to add activated ability (action)]]
-* [[How to add activated ability (dice modification effect)]]
+For players looking for help and guides, use:
 
-Creation of new content:
-* [[Actions]]
-* [[Critical Hit Cards]]
-* [[Tokens]]
-* [[Upgrades]]
+[[Player Support]]
 
-Tools:
-* [[Combat Information]]
-* [[Decision SubPhase]]
-* [[Dice Check SubPhase]]
-* [[Select Ship SubPhase]]
-* [[Triggers]]
+For developers looking for help developing, use:
+
+[[Developer Support]]
