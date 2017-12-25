@@ -26,5 +26,7 @@ This page includes information for developers to contribute to this project.
 * [[Combat Information]]
 * [[Actions static class]]
 * [[BoardManager]]
+* [[BombsManager]]
+* [[DiceRerollManager]]
 * [[Ship Shot Distance Information]]
 * [[Ship Distance Information]]
