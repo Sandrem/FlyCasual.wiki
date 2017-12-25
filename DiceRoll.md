@@ -5,7 +5,7 @@ DiceRoll class is used to store information about rolled dice
 Public properties:
 * DiceList - list of Die objects.
 * Type - Attack / Defence.
-* CheckType- Combat / Check / Virtual (assigned damage, for example).
+* CheckType - Combat / Check / Virtual (assigned damage, for example).
 * CurrentDiceRoll - static property.
 * CancelCritsFirst - for Zeb Orrelios, for example.
 * Number - number of dice in pool
