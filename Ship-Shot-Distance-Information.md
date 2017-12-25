@@ -4,7 +4,6 @@ Class ShipShotDistanceInformation is used to get information about possible shot
 
 Public properties:
 * Range
-* ChosenWeapon
 * IsObstructed - is attack obstructed by asteroids. Already calculated in ShotInfo of [[Combat Information]], in other cases you need call CheckFirelineCollisions method to calvulate this value first.
 * InShotAngle - return true if ship can attack opponent (using firing arc or can shoot outside arcs).
 * InPrimaryArc
