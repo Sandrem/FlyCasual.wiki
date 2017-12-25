@@ -27,6 +27,7 @@ This section describes the core mechnics of the x-wing game.
 * [[Actions static class]]
 * [[BoardManager]]
 * [[Ship Shot Distance Information]]
+* [[Ship Distance Information]]
 * [[Decision SubPhase]]
 * [[Dice Check SubPhase]]
 * [[Select Ship SubPhase]]
