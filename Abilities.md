@@ -1,3 +1,5 @@
+(For version 0.3.2)
+
 Use "GenericAbility" class to create new ability.
 
 Pilots and Upgrades can be assigned list of abilities. Usually they have only one ability.
