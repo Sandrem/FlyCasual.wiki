@@ -15,6 +15,7 @@ TODO: Add introduction to Triggers
 ## Gameplay Components
 This section describes the core mechnics of the x-wing game.
 
+* [[Abilities]]
 * [[Actions]]
 * [[Critical Hit Cards]]
 * [[Pilots]]
