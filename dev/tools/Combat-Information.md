@@ -1,3 +1,5 @@
+(For version 0.3.2)
+
 Static class Combat has following information:
 
 * DiceRollAttack - result of attack dices, available during defence too
