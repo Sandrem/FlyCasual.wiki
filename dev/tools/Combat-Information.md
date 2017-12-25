@@ -8,4 +8,4 @@ Static class Combat has following information:
 * Attacker
 * Defender
 * ChosenWeapon - for primary weapon this is instance of Ship.PrimaryWeaponClass
-* ShotInfo - instance of ShipShotDistanceInformation, information about range and arcs
+* ShotInfo - instance of [[Ship Shot Distance Information]], information about range and arcs
