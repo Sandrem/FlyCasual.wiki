@@ -24,7 +24,7 @@ Protected properties:
 Protected methods:
 * RegisterAbilityTrigger - more simple way to register [[Triggers]]. Don't use is this trigger must be resolved by opponent.
 * AskToUseAbility - more simple way to handle "Decision Subphase".
-* * Parameter "EventHandler useAbility" has delegate that is called if player answers "Yes". When everything is done, call "DecisionSubPhase.ConfirmDecision();" to finish "Decision Subphase" and call callback.
+  * Parameter "EventHandler useAbility" has delegate that is called if player answers "Yes". When everything is done, call "DecisionSubPhase.ConfirmDecision();" to finish "Decision Subphase" and call callback.
 Parameter "Func<bool> useByDefault" is used for AI to determine what decision will be chosen. If ability always will be used by AI, you can use delegate "AlwaysUseByDefault", if never - "NeverUseByDefault".
 Parameter "Action callback" has defaut value Triggers.FinishTrigger, should be changed if decision doesn't finish Trigger.
 * SelectTargetForAbility - more simple wat to handle "Select Ship Subphase"
