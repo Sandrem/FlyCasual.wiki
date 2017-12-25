@@ -18,6 +18,7 @@ This section describes the core mechnics of the x-wing game.
 * [[Abilities]]
 * [[Actions]]
 * [[Critical Hit Cards]]
+* [[DiceRoll]]
 * [[Pilots]]
 * [[Tokens]]
 * [[Upgrades]]
