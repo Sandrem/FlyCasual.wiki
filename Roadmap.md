@@ -19,7 +19,7 @@
 # Priority of new cards
 | Pilots | Upgrades |
 | ------ | -------- |
-|"Quickdraw", Jess Pava, Captain Nym (rebel), "Pure Sabacc", Captain Nym (scum), Kylo Ren, Poe Dameron, Wullffwarro, "Backdraft", Rear Admiral Chiraneau, Dengar, Rex, Bossk, Bobba Fett (scum), Talonbane Cobra, Guri, Corran Horn, Braylen Stramm, N'dru Suhlak, Manaroo, Tomax Bren
+|"Quickdraw", Jess Pava, Captain Nym (rebel), "Pure Sabacc", Captain Nym (scum), Kylo Ren, Poe Dameron, Wullffwarro, "Backdraft", Rear Admiral Chiraneau, Dengar, Rex, Bossk, Bobba Fett (scum), Talonbane Cobra, Guri, Corran Horn, Braylen Stramm, N'dru Suhlak, Manaroo, Tomax Bren | Harpoon Missiles, Rey, Special Ops Training, Bomblet Generator, Havoc, Collision Detector, C-3PO, "Genius", Lightweight Frame, R2-D6, Advanced Optics, Wookiee Commandos, Autoblaster Turret, Countermeasures, Crack Shot, Sabine Wren, Emperor Palpatine, Adaptability, Comm Relay, Ghost/Phantom, K4 Security Droid, Scavenger Crane, Advanced Sensors, StarViper Mk.II, Black One, Smuggling Compartment, Juke, Pattern Analyzer, Intensity, Boba Fett, Accuracy Corrector, Attanni Mindlink, Dengar, Burnout SLAM, Primed Thrusters, Kylo Ren, Experimental Interface, Plasma Torpedoes 
 
 # Features that are not planned in the nearest future
 | Feature |
