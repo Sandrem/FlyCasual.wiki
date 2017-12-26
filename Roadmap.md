@@ -9,7 +9,7 @@
 | Distance measurement rework | 0.3.4 ? | | 
 | Generation of list of targets for "Select ship" abilities| 0.3.4 ? | AI of Asajj Ventress cannot select targets |
 | Decloack subphase with correct order of decloaking | 0.3.4 ? | Use of more than one TIE Phantom per player |
-| Models as prefabs | 0.3.4 ? | |
+| Models as prefabs (optimization) | 0.3.4 ? | |
 | Uncancellable dice | 0.3.4 ? | |
 | Extra attacks with conditions | 0.3.4 ? | Dengar, IG-88B |
 | Combat interface scale for mobile devices | 0.3.4 ? | |
