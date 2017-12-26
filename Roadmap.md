@@ -6,13 +6,13 @@
 | Upgrades that use two slots | 0.3.3 | Wookiee Commandos, Bomblet Generator |
 | Two-sided upgrade cards | 0.3.3 | Intensity etc |
 | Docking / Undocking | 0.3.3 | Ghost and Phantom |
+| Combat interface scale for mobile devices | 0.3.3 | |
 | Distance measurement rework | 0.3.4 ? | | 
 | Generation of list of targets for "Select ship" abilities| 0.3.4 ? | AI of Asajj Ventress cannot select targets |
 | Decloack subphase with correct order of decloaking | 0.3.4 ? | Use of more than one TIE Phantom per player |
 | Models as prefabs (optimization) | 0.3.4 ? | |
 | Uncancellable dice | 0.3.4 ? | |
 | Extra attacks with conditions | 0.3.4 ? | Dengar, IG-88B |
-| Combat interface scale for mobile devices | 0.3.4 ? | |
 | Highligt sources of triggers | 0.3.4 ? | |
 | New Squad builder | 0.4.0 | Restart match |
 
