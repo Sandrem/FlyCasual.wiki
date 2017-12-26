@@ -2,8 +2,8 @@
 | Feature  | Planned in version | Blocks |
 | ------------- | ------------- | ------ |
 | Separate damage decks for each player  | 0.3.3  | Kylo Ren, Maarek Stele |
-| Upgrades that use two slots | 0.3.4 ? | Wookiee Commandos, Bomblet Generator |
-| Two-sided upgrade cards | 0.3.4 ? | Intensity etc |
+| Upgrades that use two slots | 0.3.3 | Wookiee Commandos, Bomblet Generator |
+| Two-sided upgrade cards | 0.3.3 | Intensity etc |
 | Distance measurement rework | 0.3.4 ? | | 
 | Generation of list of targets for "Select ship" abilities| 0.3.4 ? | AI of Asajj Ventress cannot select targets |
 | Decloack subphase with correct order of decloaking | 0.3.4 ? | Use of more than one TIE Phantom per player |
