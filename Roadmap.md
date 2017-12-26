@@ -16,6 +16,11 @@
 | Highligt sources of triggers | 0.3.4 ? | |
 | New Squad builder | 0.4.0 | Restart match |
 
+# Priority of new cards
+| Pilots | Upgrades |
+| ------ | -------- |
+|"Quickdraw", Jess Pava, Captain Nym (rebel), "Pure Sabacc", Captain Nym (scum), Kylo Ren, Poe Dameron, Wullffwarro, "Backdraft", Rear Admiral Chiraneau, Dengar, Rex, Bossk, Bobba Fett (scum), Talonbane Cobra, Guri, Corran Horn, Braylen Stramm, N'dru Suhlak, Manaroo, Tomax Bren
+
 # Features that are not planned in the nearest future
 | Feature |
 | ------- |
