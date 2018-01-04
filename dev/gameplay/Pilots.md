@@ -40,10 +40,6 @@ namespace Ship
 		PilotSkill = 6;
 		Cost = 19;
 	    }
-	    public override void InitializePilot ()
-	    {
-		base.InitializePilot ();
-	    }
         }
     }
 }
@@ -66,6 +62,7 @@ Its recommended to look at other pilot classes to get an understanding of the wo
 
 # Ship Template
 The ship template is the cardboard base that fits onto the plastic ship base.  These are unique for each ship.
+A lot of cardboard bases are already added to the game, so use this section of guide only if your ship still doesn't have cardboard.
 
 ## Texture
 Its necessary to use texture assets.  You can obtain these a number of way. The easiest is to use the following [dropbox link](https://www.dropbox.com/s/38tb6gatkkh0uyo/TTS_XWing_Images.zip?dl=0) which contains all pilots up to wave 11.
