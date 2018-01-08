@@ -4,7 +4,6 @@
 | Wave 12/13 ships | 0.3.3  | |
 | Separate damage decks for each player  | 0.3.3  | Kylo Ren, Maarek Stele |
 | Docking / Undocking | 0.3.3 | Ghost and Phantom |
-| Distance measurement rework | 0.3.3 | | 
 | Generation of list of targets for "Select ship" abilities| 0.3.3 | AI of Asajj Ventress cannot select targets |
 | Decloack subphase with correct order of decloaking | 0.3.3 | Use of more than one TIE Phantom per player |
 | Upgrades that use two slots | 0.3.3 ? | Wookiee Commandos, Bomblet Generator |
@@ -14,6 +13,7 @@
 | Uncancellable dice | 0.3.4 ? | |
 | Extra attacks with conditions | 0.3.4 ? | Dengar, IG-88B |
 | Highligt sources of triggers | 0.3.4 ? | |
+| Distance measurement rework | 0.3.4 | | 
 | New Squad builder | 0.4.0 | Restart match |
 
 # Priority of new cards
