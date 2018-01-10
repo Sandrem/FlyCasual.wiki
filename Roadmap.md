@@ -3,7 +3,7 @@
 | ------------- | ------------- | ------ |
 | Wave 12/13 ships and most popular pilots/upgrades from them | 0.3.3  | |
 | Separate damage decks for each player  | 0.3.3  | Kylo Ren, Maarek Stele |
-| Docking / Undocking | 0.3.3 | Ghost and Phantom |
+| Docking / Undocking | 0.3.3 |  |
 | Generation of list of targets for "Select ship" abilities| 0.3.3 | AI of Asajj Ventress cannot select targets |
 | Decloack subphase with correct order of decloaking | 0.3.3 | Use of more than one TIE Phantom per player |
 | Upgrades that use two slots | 0.3.3 ? | Wookiee Commandos, Bomblet Generator |
