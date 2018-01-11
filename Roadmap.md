@@ -14,6 +14,8 @@
 | Distance measurement rework | 0.3.4 | | 
 | Dual upgrade cards | 0.3.4 | Intensity etc |
 | New Squad builder | 0.4.0 | Restart match |
+| Bombs improvements | 0.4.1 | |
+| Better info-messages | 0.4.1 | |
 
 # Priority of new cards
 | Pilots | Upgrades |
