@@ -6,7 +6,7 @@
 | Docking / Undocking - complete support (failed undocking, destruction of host) | 0.4.1 |  |
 | Generation of list of targets for "Select ship" abilities for AI | 0.4.1 | AI of Asajj Ventress cannot select targets |
 | Decloack subphase with correct order of decloaking and mobile devices support | 0.4.1 | Use of more than one TIE Phantom per player, Cloaking Device |
-| Upgrades that use two slots | 0.4.1 ? | Wookiee Commandos, Bomblet Generator |
+| Upgrades that use two slots | 0.4.1 | Wookiee Commandos, Bomblet Generator |
 | Combat UI scale for mobile devices | 0.4.1 | |
 | Dual upgrade cards | 0.4.1 | Intensity etc |
 | Bombs improvements (mobile UI for template selection, bomb-related ships and upgrades) | 0.4.1 | |
