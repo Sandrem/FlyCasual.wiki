@@ -39,4 +39,3 @@
 | Game log |
 | Chat for network games |
 | Profiles, nicks and avatars, statistics |
-| Activation of ship during combat (Fenn Rau) |
