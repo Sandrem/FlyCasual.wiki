@@ -15,6 +15,8 @@
 | Models as prefabs (optimization) | ? | |
 | Highligt sources of triggers | ? | |
 | Distance measurement rework | ? | | 
+| Asteroid setup subphase | 0.5.0 | | 
+| Debris | 0.5.0 | | 
 
 # Priority of new cards
 | Pilots | Upgrades |
@@ -28,8 +30,6 @@
 | Add sliding to Tarrol Roll |
 | Add reverse maneuver |
 | Fix order of special effects |
-| Asteroids setup |
-| Debris |
 | Tractor Beam |
 | HotAC Campaign |
 | AI: Barrel Roll and Boost |
