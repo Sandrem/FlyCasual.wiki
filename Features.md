@@ -127,3 +127,13 @@
 **Task:** Prefab of ship must not have any models. Model of ship must be added to ship from separate prefab that contains only one model.
 
 **Blocks:** Quick loading of battle scene, higher FPS (?)
+
+### Logic: Highlist sources of triggers
+
+**Prioirity:** Low
+
+**Description:** If one trigger can be caused by few ships at the same moment (example: Console Fire at the beginng of Combat Phase) - there is no way to understand what ship caused what trigger.
+
+**Task:** When mouse hover button of trigger in decision window - highlight ship that caused this trigger.
+
+**Blocks:** Nothing
