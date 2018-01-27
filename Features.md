@@ -107,3 +107,13 @@
 **Task:** Change messages to show image and name of card that caused the message. Show something for system messages too.
 
 **Blocks:** Nothing
+
+### Rules: Uncancellable dice
+
+**Prioirity:** Medium
+
+**Description:** Uncancellable dice is not supported
+
+**Task:** Die must have property IsUncancellable. It must be used in damage predicition window and damage calculation methods. AI improvements are needed too.
+
+**Blocks:** Autoblaster turret
