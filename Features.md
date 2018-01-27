@@ -177,3 +177,23 @@
 **Task:** Add alternative battle scene. Use Hoth battle terrain with AT-ATs. Use semi-transparent square instead of playmat. Use ship base projections instead of bases. Replace asteroids by something another (?)
 
 **Blocks:** Nothing
+
+###: AI: Barrel Roll / Boost
+
+**Prioirity:** Low
+
+**Description:** AI doesn't know how to do barrel roll / boost and why they can be done.
+
+**Task:** AI must check possible positions of barrel roll / boost, determine benefits and generate priority value for this action. Then, if priority action is highest, perfrom it. See HotAC AI rules to determine priority.
+
+**Blocks:** Better AI
+
+###: AI: Plan movement 2 steps ahead
+
+**Prioirity:** Low
+
+**Description:** AI plans movement only 1 turn ahead. It avoids to leave the board, but can move in position when all next movements are off the board.
+
+**Task:** AI must plan 2 turns ahead.
+
+**Blocks:** Better AI
