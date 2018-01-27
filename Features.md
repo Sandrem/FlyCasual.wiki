@@ -117,3 +117,13 @@
 **Task:** Die must have property IsUncancellable. It must be used in damage predicition window and damage calculation methods. AI improvements are needed too.
 
 **Blocks:** Autoblaster turret
+
+### Optimization: Models as prefabs
+
+**Prioirity:** Medium/Low
+
+**Description:** Current prefab of ship contains all models of ships
+
+**Task:** Prefab of ship must not have any models. Model of ship must be added to ship from separate prefab that contains only one model.
+
+**Blocks:** Quick loading of battle scene, higher FPS (?)
