@@ -2,7 +2,7 @@
 
 Priority: High
 
-Description: At the moment both players use shared critical hits deck. Players draw random card from the deck. This random value is synchronized betweek clients each time when player draws card. Assigned facedown cards and faceup cards are two different lists of GenericShip.
+*Description*: At the moment both players use shared critical hits deck. Players draw random card from the deck. This random value is synchronized betweek clients each time when player draws card. Assigned facedown cards and faceup cards are two different lists of GenericShip.
 
 Task: Use separate damage decks. Generate order of cards in decks during start of the battle and shuffling. Use seed for randomization. Synchronize seed between clients during start of the battle and shuffling. Use "IsFaceup" property for GenericCritCard. Use properties FacedownCritCards and FaceupCritCards for GenericShip.
 
