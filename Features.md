@@ -167,3 +167,13 @@
 **Task:** Add asteroid selection in squad builder. Add asteroid setup step. Measure distance between asteroids. Teach AI how to setup asteroids. Add "auto-setup" patterns for quick setup.
 
 **Blocks:** Asteroid setup rule
+
+### Awesomeness: Awesome battle scene
+
+**Prioirity:** Low
+
+**Description:** Current battle scene is a table floating in the space
+
+**Task:** Add alternative battle scene. Use Hoth battle terrain with AT-ATs. Use semi-transparent square instead of playmat. Use ship base projections instead of bases. Replace asteroids by something another (?)
+
+**Blocks:** Nothing
