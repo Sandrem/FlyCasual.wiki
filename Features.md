@@ -87,3 +87,13 @@
 **Task:** Scale interface in combat too. Find how to handle situations with 8x ships with tokens.
 
 **Blocks:** Good UI for mobile devices with high resolution of display.
+
+### Dual upgrades
+
+**Prioirity:** Medium
+
+**Description:** Upgrades that have two sides.
+
+**Task:** Add support of upgrades that have two sides. Select side during setup. Handle discard, flip faceup.
+
+**Blocks:** Intensity, Adaptivity etc
