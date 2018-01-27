@@ -147,3 +147,11 @@
 **Task:** If ship has both in-arc and outside-arc weapons, when enemy ship is seleted for attack - ask first for what type of shot distance is measured.
 
 **Blocks:** Correct distance measurement for ships that have both in-arc and outside-arc weapon.
+
+### Rules: Debris
+
+**Description:** At the moment only asteroids are supported.
+
+**Task:** Support debris.
+
+**Blocks:** Debris.
