@@ -178,7 +178,7 @@
 
 **Blocks:** Nothing
 
-###: AI: Barrel Roll / Boost
+### AI: Barrel Roll / Boost
 
 **Prioirity:** Low
 
@@ -188,7 +188,7 @@
 
 **Blocks:** Better AI
 
-###: AI: Plan movement 2 steps ahead
+### AI: Plan movement 2 steps ahead
 
 **Prioirity:** Low
 
