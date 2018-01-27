@@ -1,4 +1,4 @@
-### Separate damage decks
+### Rules: Separate damage decks
 
 **Priority:** High
 
@@ -8,7 +8,7 @@
 
 **Blocks:** Kylo Ren (pilot and crew)
 
-### Activation during combat
+### Rules: Activation during combat
 
 **Priority:** High
 
@@ -18,7 +18,7 @@
 
 **Blocks:** Fenn Rau (rebel)
 
-### Docking/Deploy - complete support
+### Rules: Docking/Deploy - complete support
 
 **Prioirity:** High/Medium
 
@@ -38,7 +38,7 @@
 
 **Blocks:** Asajj Ventress and few another abilities as AI-opponents
 
-### Decloak subphase
+### Phases: Decloak subphase
 
 **Prioirity:** Medium
 
@@ -48,7 +48,7 @@
 
 **Blocks:** Decloak on mobile devices. Correct decloak if player has 2+ cloaked ships.
 
-### Upgrades that require two slots
+### Upgrades: Upgrades that require two slots
 
 **Prioirity:** Medium
 
@@ -58,7 +58,7 @@
 
 **Blocks:** Emperor Palpatine, Bomblet Generator etc
 
-### Mobile UI for bomb-drop when there are few templates
+### UI: Mobile UI for bomb-drop when there are few templates
 
 **Prioirity:** Medium/Low
 
@@ -68,7 +68,7 @@
 
 **Blocks:** Correct bomb-drop when there are few templates on mobile devices.
 
-### Replacement effects
+### Logic: Replacement effects
 
 **Prioirity:** Medium
 
@@ -78,7 +78,7 @@
 
 **Blocks:** Genius, Trajectory Simulator
 
-### Scale of combat UI
+### UI: Scale of combat UI
 
 **Prioirity:** Low
 
@@ -88,7 +88,7 @@
 
 **Blocks:** Good UI for mobile devices with high resolution of display.
 
-### Dual upgrades
+### Upgrades: Dual upgrades
 
 **Prioirity:** Medium
 
@@ -97,3 +97,13 @@
 **Task:** Add support of upgrades that have two sides. Select side during setup. Handle discard, flip faceup.
 
 **Blocks:** Intensity, Adaptivity etc
+
+### UI: Better info-messages
+
+**Prioirity:** Medium
+
+**Description:** Current messages are just text on green/red rectangle
+
+**Task:** Change messages to show image and name of card that caused the message. Show something for system messages too.
+
+**Blocks:** Nothing
