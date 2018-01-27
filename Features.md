@@ -47,3 +47,13 @@
 **Task:** Add UI similiar to mobile battel roll UI. Use separate subphase that use pilot skill, like activation subphase.
 
 **Blocks:** Decloak on mobile devices. Correct decloak if player has 2+ cloaked ships.
+
+### Upgrades that require two slots
+
+**Prioirity:** Medium
+
+**Description:** Upgrades that require two slots are not supported.
+
+**Task:** Add support of upgrades that require two slots. These upgrades also must support two different slots.
+
+**Blocks:** Emperor Palpatine, Bomblet Generator etc
