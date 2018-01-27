@@ -137,3 +137,13 @@
 **Task:** When mouse hover button of trigger in decision window - highlight ship that caused this trigger.
 
 **Blocks:** Nothing
+
+### Logic: Distance measurement
+
+**Prioirity:** Medium
+
+**Description:** When player selects target, distance is measured by arc-type of primary weapon. If ship's primary weapon is in-arc only, then distance is measured from arc event if you plan to shoot with turret.
+
+**Task:** If ship has both in-arc and outside-arc weapons, when enemy ship is seleted for attack - ask first for what type of shot distance is measured.
+
+**Blocks:** Correct distance measurement for ships that have both in-arc and outside-arc weapon.
