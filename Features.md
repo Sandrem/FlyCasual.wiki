@@ -118,7 +118,7 @@
 
 **Blocks:** Autoblaster turret
 
-### Optimization: Models as prefabs
+### Optimization: Ship models as prefabs
 
 **Prioirity:** Medium/Low
 
