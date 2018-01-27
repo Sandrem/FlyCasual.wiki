@@ -57,3 +57,13 @@
 **Task:** Add support of upgrades that require two slots. These upgrades also must support two different slots.
 
 **Blocks:** Emperor Palpatine, Bomblet Generator etc
+
+### Mobile UI for bomb-drop when there are few templates
+
+**Prioirity:** Low
+
+**Description:** Current UI suport only PC
+
+**Task:** Adapt UI to mobile devices, as in Boost action.
+
+**Blocks:** Correct bomb-drop when there are few templates on mobile devices.
