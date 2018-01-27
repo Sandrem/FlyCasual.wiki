@@ -60,10 +60,20 @@
 
 ### Mobile UI for bomb-drop when there are few templates
 
-**Prioirity:** Low
+**Prioirity:** Medium/Low
 
 **Description:** Current UI suport only PC
 
 **Task:** Adapt UI to mobile devices, as in Boost action.
 
 **Blocks:** Correct bomb-drop when there are few templates on mobile devices.
+
+### Replacement effects
+
+**Prioirity:** Medium
+
+**Description:** Replacement effects are different from Stack and Triggers. Only one replacement effect can be resolved, it is resolved instead of default action.
+
+**Task:** Event add alternative Action instead of default Action. Then decision is shown to select what Action will be used. Action of replacement effect is executed instead of default action.
+
+**Blocks:** Genius, Trajectory Simulator
