@@ -77,3 +77,13 @@
 **Task:** Event add alternative Action instead of default Action. Then decision is shown to select what Action will be used. Action of replacement effect is executed instead of default action.
 
 **Blocks:** Genius, Trajectory Simulator
+
+### Scale of combat UI
+
+**Prioirity:** Low
+
+**Description:** UI in menu is scaled. UI in battle is not scaled - this cause problems on mobile devices with high resolution of display, for example, it is very complex to select maneuver in maneuver window.
+
+**Task:** Scale interface in combat too. Find how to handle situations with 8x ships with tokens.
+
+**Blocks:** Good UI for mobile devices with high resolution of display.
