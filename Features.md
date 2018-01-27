@@ -150,8 +150,20 @@
 
 ### Rules: Debris
 
+**Prioirity:** Low
+
 **Description:** At the moment only asteroids are supported.
 
 **Task:** Support debris.
 
 **Blocks:** Debris.
+
+### Phase: Asteroid setup subphase
+
+**Prioirity:** Medium
+
+**Description:** At the moment position of asteroids is static
+
+**Task:** Add asteroid selection in squad builder. Add asteroid setup step. Measure distance between asteroids. Teach AI how to setup asteroids. Add "auto-setup" patterns for quick setup.
+
+**Blocks:** Asteroid setup rule
