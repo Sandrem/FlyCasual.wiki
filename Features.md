@@ -207,3 +207,13 @@
 **Task:** Show assigned/spent tokens in the same way as damage is shown
 
 **Blocks:** Nothing
+
+### Logic: Remove Token as event+triggerPoint
+
+**Prioirity:** Medium
+
+**Description:** RemoveToken is called without callback
+
+**Task:** Call RemoveToken with callback (as SpendToken). Inside RemoveToken method add event and trigger-point.
+
+**Blocks:** Inspiring Recruits
