@@ -197,3 +197,13 @@
 **Task:** AI must plan 2 turns ahead.
 
 **Blocks:** Better AI
+
+### UI: Show assigned/spent tokens
+
+**Prioirity:** Medium
+
+**Description:** There is no feedback for assigned/spent tokens.
+
+**Task:** Show assigned/spent tokens in the same way as damage is shown
+
+**Blocks:** Nothing
