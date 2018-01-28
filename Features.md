@@ -128,7 +128,7 @@
 
 **Blocks:** Quick loading of battle scene, higher FPS (?)
 
-### Logic: Highlist sources of triggers
+### Logic: Highlight sources of triggers
 
 **Prioirity:** Low
 
