@@ -1,6 +1,7 @@
 # In version 0.4.2
 
 ## Finished
+
 Pilots:
 * Talonbane Cobra
 
@@ -11,4 +12,28 @@ Upgrades:
 * Flechette Torpedoes
 
 ## Planned
-(empty)
+
+Pilots:
+* Quickdraw
+* Nym (rebel)
+* Nym (scum)
+* Kylo Ren
+* Fenn Rau (rebel)
+* Ashoka Tano
+* Captain Rex
+* Inaldra
+
+Upgrades:
+* Kylo Ren
+* Harpoon Missiles
+* Bomblet Generator
+* Unguided Rockets
+* Wookiee Commandos
+* Adaptability
+* Intensity
+* Experimental Interface
+* R5-P9
+* Genius
+* Trajectory Simulator
+* Autoblaster Turret
+* Inspiring Recruit
