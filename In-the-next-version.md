@@ -37,3 +37,4 @@ Upgrades:
 * Trajectory Simulator
 * Autoblaster Turret
 * Inspiring Recruit
+* Ion Bombs
