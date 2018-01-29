@@ -38,3 +38,4 @@ Upgrades:
 * Autoblaster Turret
 * Inspiring Recruit
 * Ion Bombs
+* Pattern Analyzer
