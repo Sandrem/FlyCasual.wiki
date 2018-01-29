@@ -10,6 +10,7 @@ Upgrades:
 * Outlaw Tech
 * BTL-A4 Y-Wing
 * Flechette Torpedoes
+* Pattern Analyzer
 
 ## Planned
 
@@ -38,4 +39,3 @@ Upgrades:
 * Autoblaster Turret
 * Inspiring Recruit
 * Ion Bombs
-* Pattern Analyzer
