@@ -4,6 +4,7 @@
 
 Pilots:
 * Talonbane Cobra
+* Quickdraw
 
 Upgrades:
 * Special Ops
@@ -15,7 +16,6 @@ Upgrades:
 ## Planned
 
 Pilots:
-* Quickdraw
 * Nym (rebel)
 * Nym (scum)
 * Kylo Ren
