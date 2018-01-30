@@ -12,6 +12,7 @@ Upgrades:
 * BTL-A4 Y-Wing
 * Flechette Torpedoes
 * Pattern Analyzer
+* Inspiring Recruit
 
 ## Planned
 
@@ -37,5 +38,4 @@ Upgrades:
 * Genius
 * Trajectory Simulator
 * Autoblaster Turret
-* Inspiring Recruit
 * Ion Bombs
