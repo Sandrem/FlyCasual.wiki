@@ -5,6 +5,7 @@
 Pilots:
 * Talonbane Cobra
 * Quickdraw
+* Sol Sixxa 
 
 Upgrades:
 * Special Ops
