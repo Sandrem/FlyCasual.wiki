@@ -39,3 +39,4 @@ Upgrades:
 * Trajectory Simulator
 * Autoblaster Turret
 * Ion Bombs
+* Opportunist
