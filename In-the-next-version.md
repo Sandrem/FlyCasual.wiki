@@ -14,7 +14,7 @@ Upgrades:
 * Pattern Analyzer
 * Inspiring Recruit
 
-## Planned
+## Planned / In progress
 
 Pilots:
 * Nym (rebel)
