@@ -40,3 +40,6 @@ Upgrades:
 * Autoblaster Turret
 * Ion Bombs
 * Opportunist
+* Daredevil
+* Decoy
+* Wingman
