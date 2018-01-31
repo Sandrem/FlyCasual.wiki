@@ -14,6 +14,7 @@ Upgrades:
 * Flechette Torpedoes
 * Pattern Analyzer
 * Inspiring Recruit
+* Sabine's Masterpiece
 
 ## Planned / In progress
 
