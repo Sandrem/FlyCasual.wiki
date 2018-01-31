@@ -45,3 +45,4 @@ Upgrades:
 * Daredevil
 * Decoy
 * Wingman
+* Zuckuss (crew)
