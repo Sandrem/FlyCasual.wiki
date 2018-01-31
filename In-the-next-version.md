@@ -15,6 +15,7 @@ Upgrades:
 * Pattern Analyzer
 * Inspiring Recruit
 * Sabine's Masterpiece
+* Opportunist
 
 ## Planned / In progress
 
@@ -41,7 +42,6 @@ Upgrades:
 * Trajectory Simulator
 * Autoblaster Turret
 * Ion Bombs
-* Opportunist
 * Daredevil
 * Decoy
 * Wingman
