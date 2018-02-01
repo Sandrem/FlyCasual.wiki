@@ -6,6 +6,7 @@ Pilots:
 * Talonbane Cobra
 * Quickdraw
 * Sol Sixxa 
+* Fenn Rau (rebel)
 
 Upgrades:
 * Special Ops
@@ -24,7 +25,6 @@ Pilots:
 * Nym (rebel)
 * Nym (scum)
 * Kylo Ren
-* Fenn Rau (rebel)
 * Ashoka Tano
 * Captain Rex
 * Inaldra
