@@ -29,6 +29,8 @@ Pilots:
 * Ashoka Tano
 * Captain Rex
 * Inaldra
+* Boba Fett (S&V)
+* Jess Pava
 
 Upgrades:
 * Kylo Ren
