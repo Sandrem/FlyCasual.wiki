@@ -18,6 +18,7 @@ Upgrades:
 * Sabine's Masterpiece
 * Opportunist
 * Ion Bombs
+* Kyle Katarn (crew)
 
 ## Planned / In progress
 
@@ -46,4 +47,3 @@ Upgrades:
 * Decoy
 * Wingman
 * Zuckuss (crew)
-* Kyle Katarn (crew)
