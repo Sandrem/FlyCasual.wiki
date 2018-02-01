@@ -46,3 +46,4 @@ Upgrades:
 * Decoy
 * Wingman
 * Zuckuss (crew)
+* Kyle Katarn (crew)
