@@ -8,16 +8,6 @@
 
 **Blocks:** Kylo Ren (pilot and crew)
 
-### Rules: Activation during combat
-
-**Priority:** High
-
-**Description:** At the moment there is no activation during combat. Attack is started when both attacker and defender are selected. Player can activate ships in any order, and, if first attack attempt was failed, re-activate them later, after attacks of another ships
-
-**Task:** UI/UX must be planned first.
-
-**Blocks:** Fenn Rau (rebel)
-
 ### Rules: Docking/Deploy - complete support
 
 **Prioirity:** High/Medium
@@ -208,12 +198,22 @@
 
 **Blocks:** Nothing
 
-### Logic: Remove Token as event+triggerPoint
+### UI: Notification sound when opponent joins hosted multiplayer game
 
 **Prioirity:** Medium
 
-**Description:** RemoveToken is called without callback
+**Description:** Notification sound when opponent joins hosted multiplayer game - play sound.
 
-**Task:** Call RemoveToken with callback (as SpendToken). Inside RemoveToken method add event and trigger-point.
+**Task:** Add "play sound" to the start of the match on host side.
 
-**Blocks:** Inspiring Recruits
+**Blocks:** Nothing
+
+### UI: Mods indicator for multiplayer
+
+**Prioirity:** Medium
+
+**Description:** Host chooses is mods allowed or not
+
+**Task:** add checkbox to UI and check of squad of player who wants to connect
+
+**Blocks:** Nothing
