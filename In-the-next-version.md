@@ -16,6 +16,7 @@ Upgrades:
 * Inspiring Recruit
 * Sabine's Masterpiece
 * Opportunist
+* Ion Bombs
 
 ## Planned / In progress
 
@@ -41,7 +42,6 @@ Upgrades:
 * Genius
 * Trajectory Simulator
 * Autoblaster Turret
-* Ion Bombs
 * Daredevil
 * Decoy
 * Wingman
