@@ -19,6 +19,8 @@ Upgrades:
 * Opportunist
 * Ion Bombs
 * Kyle Katarn (crew)
+* "Genius"
+* Trajectory Simulator
 
 ## Planned / In progress
 
@@ -42,8 +44,6 @@ Upgrades:
 * Intensity
 * Experimental Interface
 * R5-P9
-* Genius
-* Trajectory Simulator
 * Autoblaster Turret
 * Daredevil
 * Decoy
