@@ -45,7 +45,6 @@ Upgrades:
 * Intensity
 * Experimental Interface
 * R5-P9
-* Autoblaster Turret
 * Daredevil
 * Decoy
 * Wingman
