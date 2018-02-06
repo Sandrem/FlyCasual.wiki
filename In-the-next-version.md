@@ -50,3 +50,4 @@ Upgrades:
 * Decoy
 * Wingman
 * Zuckuss (crew)
+* Tail Gunner
