@@ -38,11 +38,6 @@ Pilots:
 Upgrades:
 * Kylo Ren (crew)
 * Harpoon Missiles
-* Bomblet Generator
-* Unguided Rockets
-* Wookiee Commandos
-* Adaptability
-* Intensity
 * Experimental Interface
 * R5-P9
 * Daredevil
