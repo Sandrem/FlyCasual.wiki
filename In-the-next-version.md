@@ -7,6 +7,8 @@ Pilots:
 * Quickdraw
 * Sol Sixxa 
 * Fenn Rau (rebel)
+* Nym (rebel)
+* Nym (scum)
 
 Upgrades:
 * Special Ops
@@ -21,12 +23,11 @@ Upgrades:
 * Kyle Katarn (crew)
 * "Genius"
 * Trajectory Simulator
+* Sabine Wren (crew)
 
 ## Planned / In progress
 
 Pilots:
-* Nym (rebel)
-* Nym (scum)
 * Kylo Ren
 * Ashoka Tano
 * Captain Rex
@@ -35,7 +36,7 @@ Pilots:
 * Jess Pava
 
 Upgrades:
-* Kylo Ren
+* Kylo Ren (crew)
 * Harpoon Missiles
 * Bomblet Generator
 * Unguided Rockets
