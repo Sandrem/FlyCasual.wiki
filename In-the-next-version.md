@@ -9,6 +9,7 @@ Pilots:
 * Fenn Rau (rebel)
 * Nym (rebel)
 * Nym (scum)
+* Emon Azzameen
 
 Upgrades:
 * Special Ops
