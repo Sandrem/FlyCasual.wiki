@@ -25,6 +25,7 @@ Upgrades:
 * "Genius"
 * Trajectory Simulator
 * Sabine Wren (crew)
+* Tail Gunner
 
 ## Planned / In progress
 
@@ -45,4 +46,3 @@ Upgrades:
 * Decoy
 * Wingman
 * Zuckuss (crew)
-* Tail Gunner
