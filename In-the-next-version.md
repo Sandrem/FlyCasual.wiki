@@ -27,6 +27,7 @@ Upgrades:
 * Sabine Wren (crew)
 * Tail Gunner
 * Accuracy Corrector
+* BTL-A4 Y-wing
 
 ## Planned / In progress
 
