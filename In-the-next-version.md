@@ -26,6 +26,7 @@ Upgrades:
 * Trajectory Simulator
 * Sabine Wren (crew)
 * Tail Gunner
+* Accuracy Corrector
 
 ## Planned / In progress
 
