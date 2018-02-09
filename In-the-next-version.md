@@ -10,6 +10,7 @@ Pilots:
 * Nym (rebel)
 * Nym (scum)
 * Emon Azzameen
+* "Zeta ace"
 
 Upgrades:
 * Special Ops
