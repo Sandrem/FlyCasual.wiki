@@ -21,7 +21,7 @@
 # Priority of new cards
 | Pilots | Upgrades |
 | ------ | -------- |
-|"Quickdraw", Jess Pava, Captain Nym (rebel), Captain Nym (scum), Kylo Ren, Rex, Bobba Fett (scum), Talonbane Cobra, Braylen Stramm, Tomax Bren | Harpoon Missiles, Special Ops Training, Bomblet Generator, Collision Detector, C-3PO, "Genius", Lightweight Frame, Wookiee Commandos, Autoblaster Turret, Crack Shot, Sabine Wren, Emperor Palpatine, Adaptability, Scavenger Crane, Smuggling Compartment, Pattern Analyzer, Intensity, Boba Fett, Accuracy Corrector, Primed Thrusters, Kylo Ren, Experimental Interface, Plasma Torpedoes 
+|Jess Pava, Kylo Ren, Rex, Bobba Fett (scum), Braylen Stramm, Tomax Bren | Harpoon Missiles, Bomblet Generator, Collision Detector, C-3PO, "Genius", Lightweight Frame, Wookiee Commandos, Autoblaster Turret, Crack Shot, Emperor Palpatine, Adaptability, Scavenger Crane, Smuggling Compartment, Pattern Analyzer, Intensity, Boba Fett, Primed Thrusters, Kylo Ren, Experimental Interface, Plasma Torpedoes 
 
 # Features that are not planned in the nearest future
 | Feature |
