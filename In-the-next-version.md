@@ -11,6 +11,8 @@ Pilots:
 * Nym (scum)
 * Emon Azzameen
 * "Zeta ace"
+* "Scourge"
+* Eaden Vrill
 
 Upgrades:
 * Special Ops
