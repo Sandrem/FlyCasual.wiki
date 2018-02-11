@@ -41,6 +41,8 @@ Pilots:
 * Inaldra
 * Boba Fett (S&V)
 * Jess Pava
+* Countess Ryad
+* Juno Eclipse
 
 Upgrades:
 * Kylo Ren (crew)
