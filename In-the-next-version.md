@@ -13,6 +13,8 @@ Pilots:
 * "Zeta ace"
 * "Scourge"
 * Eaden Vrill
+* Kylo Ren (TIE Silencer)
+* Kylo Ren (Upsilon-class Shuttle)
 
 Upgrades:
 * Special Ops
@@ -31,11 +33,11 @@ Upgrades:
 * Tail Gunner
 * Accuracy Corrector
 * BTL-A4 Y-wing
+* Kylo Ren (crew)
 
 ## Planned / In progress
 
 Pilots:
-* Kylo Ren
 * Ashoka Tano
 * Captain Rex
 * Inaldra
@@ -45,7 +47,6 @@ Pilots:
 * Juno Eclipse
 
 Upgrades:
-* Kylo Ren (crew)
 * Harpoon Missiles
 * Experimental Interface
 * R5-P9
