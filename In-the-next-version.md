@@ -15,6 +15,8 @@ Pilots:
 * Eaden Vrill
 * Kylo Ren (TIE Silencer)
 * Kylo Ren (Upsilon-class Shuttle)
+* Countess Ryad
+* Juno Eclipse
 
 Upgrades:
 * Special Ops
@@ -43,8 +45,6 @@ Pilots:
 * Inaldra
 * Boba Fett (S&V)
 * Jess Pava
-* Countess Ryad
-* Juno Eclipse
 
 Upgrades:
 * Harpoon Missiles
