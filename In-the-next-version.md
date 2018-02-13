@@ -17,6 +17,9 @@ Pilots:
 * Kylo Ren (Upsilon-class Shuttle)
 * Countess Ryad
 * Juno Eclipse
+* Kath Scarlet (S&V)
+* Graz the Hunter
+* Tetran Cowall
 
 Upgrades:
 * Special Ops
