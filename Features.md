@@ -217,3 +217,13 @@
 **Task:** add checkbox to UI and check of squad of player who wants to connect
 
 **Blocks:** Nothing
+
+### UI: Skip all skippable triggers
+
+**Prioirity:** Low
+
+**Description:** If player has few skippable triggers (like 2x Glitterstim and Coutermeasures), he can press Skip button to skip all these triggers and avoid "Yes/No" questions.
+
+**Task:** Add flag to all triggers that can be skipped. Show skip button with correct delegate duting this decision subphase.
+
+**Blocks:** Nothing
