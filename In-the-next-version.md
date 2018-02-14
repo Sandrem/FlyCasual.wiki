@@ -57,3 +57,4 @@ Upgrades:
 * Decoy
 * Wingman
 * Zuckuss (crew)
+* Leebo (crew)
