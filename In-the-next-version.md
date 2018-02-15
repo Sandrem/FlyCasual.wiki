@@ -39,6 +39,7 @@ Upgrades:
 * Accuracy Corrector
 * BTL-A4 Y-wing
 * Kylo Ren (crew)
+* Leebo (crew)
 
 ## Planned / In progress
 
@@ -57,4 +58,3 @@ Upgrades:
 * Decoy
 * Wingman
 * Zuckuss (crew)
-* Leebo (crew)
