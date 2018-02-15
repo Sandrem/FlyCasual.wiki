@@ -20,6 +20,7 @@ Pilots:
 * Kath Scarlet (S&V)
 * Graz the Hunter
 * Tetran Cowall
+* Inaldra
 
 Upgrades:
 * Special Ops
@@ -46,7 +47,6 @@ Upgrades:
 Pilots:
 * Ashoka Tano
 * Captain Rex
-* Inaldra
 * Boba Fett (S&V)
 * Jess Pava
 
