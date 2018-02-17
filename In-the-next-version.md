@@ -41,6 +41,7 @@ Upgrades:
 * BTL-A4 Y-wing
 * Kylo Ren (crew)
 * Leebo (crew)
+* R5-P9
 
 ## Planned / In progress
 
@@ -53,7 +54,6 @@ Pilots:
 Upgrades:
 * Harpoon Missiles
 * Experimental Interface
-* R5-P9
 * Daredevil
 * Decoy
 * Wingman
