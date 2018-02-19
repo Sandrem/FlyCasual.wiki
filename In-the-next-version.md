@@ -42,6 +42,9 @@ Upgrades:
 * Kylo Ren (crew)
 * Leebo (crew)
 * R5-P9
+* Synced Turret
+* Hotshot Co-Pilot
+* Harpoon Missiles
 
 ## Planned / In progress
 
@@ -52,7 +55,6 @@ Pilots:
 * Jess Pava
 
 Upgrades:
-* Harpoon Missiles
 * Experimental Interface
 * Daredevil
 * Decoy
