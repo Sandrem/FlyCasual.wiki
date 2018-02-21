@@ -21,6 +21,8 @@ Pilots:
 * Graz the Hunter
 * Tetran Cowall
 * Inaldra
+* Maarek Stele (TIE Advanced)
+* Maarek Stele (TIE Defender)
 
 Upgrades:
 * Special Ops
