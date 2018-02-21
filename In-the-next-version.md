@@ -45,6 +45,7 @@ Upgrades:
 * Synced Turret
 * Hotshot Co-Pilot
 * Harpoon Missiles
+* Fearlessness
 
 ## Planned / In progress
 
