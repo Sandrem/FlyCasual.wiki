@@ -48,6 +48,7 @@ Upgrades:
 * Hotshot Co-Pilot
 * Harpoon Missiles
 * Fearlessness
+* Targeting Scrambler
 
 ## Planned / In progress
 
