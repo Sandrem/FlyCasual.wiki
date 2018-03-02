@@ -1,7 +1,7 @@
 # Planned features
 | Feature  | Planned in version | Blocks |
 | ------------- | ------------- | ------ |
-| **Support of two-slots cards** | 0.4.3 |  |
+| **Support of two-slot cards** | 0.4.3 |  |
 | **Support of dual cards** | 0.4.3 |  |
 | AI: Support of additional attacks | 0.4.3 |  |
 | Decloack subphase with correct order of decloaking and mobile devices support | 0.4.3 | Use of more than one TIE Phantom per player, Cloaking Device |
