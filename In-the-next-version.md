@@ -2,6 +2,9 @@
 
 ## Finished
 
+Upgrades:
+* Lightning Reflexes
+
 ## Planned / In progress
 
 Pilots:
@@ -9,7 +12,6 @@ Pilots:
 * Captain Rex
 
 Upgrades:
-* Lightning Reflexes
 * Death Troopers
 * Bomblet Generator
 * Emperor Palpatine
