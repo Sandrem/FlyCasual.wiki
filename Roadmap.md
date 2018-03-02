@@ -12,6 +12,7 @@
 | Models as prefabs (optimization) | 0.4.3 | |
 | Conditions without modification of game objects | 0.4.3 | |
 | Animation of S-foils | 0.4.3 | |
+| Tractor beam | 0.4.3 ? | |
 | Highligt sources of triggers | ? | |
 | Combat UI scale for mobile devices | 0.4.4 ? | |
 | Asteroid setup subphase | 0.5.0 | | 
