@@ -7,8 +7,6 @@
 Pilots:
 * Ashoka Tano
 * Captain Rex
-* Boba Fett (S&V)
-* Jess Pava
 
 Upgrades:
 * Lightning Reflexes
