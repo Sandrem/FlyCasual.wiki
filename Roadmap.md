@@ -21,7 +21,7 @@
 # Priority of new cards
 | Pilots | Upgrades |
 | ------ | -------- |
-|Jess Pava, Kylo Ren, Rex, Bobba Fett (scum), Braylen Stramm, Tomax Bren | Harpoon Missiles, Bomblet Generator, Collision Detector, C-3PO, "Genius", Lightweight Frame, Wookiee Commandos, Autoblaster Turret, Crack Shot, Emperor Palpatine, Adaptability, Scavenger Crane, Smuggling Compartment, Pattern Analyzer, Intensity, Boba Fett, Primed Thrusters, Kylo Ren, Experimental Interface, Plasma Torpedoes 
+|Rex, Braylen Stramm, Tomax Bren | Collision Detector, C-3PO, Lightweight Frame, Wookiee Commandos, Autoblaster Turret, Crack Shot, Emperor Palpatine, Adaptability, Scavenger Crane, Smuggling Compartment, Boba Fett (crew), Primed Thrusters, Experimental Interface, Plasma Torpedoes 
 
 # Features that are not planned in the nearest future
 | Feature |
@@ -30,7 +30,6 @@
 | Add sliding to Tarrol Roll |
 | Add reverse maneuver |
 | Fix order of special effects |
-| Tractor Beam |
 | HotAC Campaign |
 | AI: Barrel Roll and Boost |
 | AI: Plan for 2 turns ahead |
