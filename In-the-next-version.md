@@ -3,6 +3,7 @@
 ## Finished
 
 Upgrades:
+* Intensity
 * Lightning Reflexes
 
 ## Planned / In progress
@@ -19,6 +20,7 @@ Upgrades:
 * Unguided Rockets
 * Wookiee Commandos
 * Lightweight Frame
+* Adaptability
 * Experimental Interface
 * Daredevil
 * Decoy
