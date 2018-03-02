@@ -3,6 +3,7 @@
 ## Finished
 
 Upgrades:
+* Bomblet Generator
 * Intensity
 * Lightning Reflexes
 
@@ -14,7 +15,6 @@ Pilots:
 
 Upgrades:
 * Death Troopers
-* Bomblet Generator
 * Emperor Palpatine
 * Jabba The Hutt
 * Unguided Rockets
