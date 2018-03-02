@@ -1,7 +1,7 @@
 # Planned features
 | Feature  | Planned in version | Blocks |
 | ------------- | ------------- | ------ |
-| AIL Support of additional attacks | 0.4.3 |  |
+| AI: Support of additional attacks | 0.4.3 |  |
 | Decloack subphase with correct order of decloaking and mobile devices support | 0.4.3 | Use of more than one TIE Phantom per player, Cloaking Device |
 | Distance measurement rework | 0.4.3 | | 
 | Better info-messages (with images of card-source of message) | 0.4.3 | |
