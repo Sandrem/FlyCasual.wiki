@@ -1,20 +1,16 @@
 # Planned features
 | Feature  | Planned in version | Blocks |
 | ------------- | ------------- | ------ |
-| Kylo Ren, Fenn Rau | 0.4.2  | |
-| Separate damage decks for each player, order generation/syncronization by seed  | 0.4.2  | Kylo Ren, Maarek Stele |
-| Docking / Undocking - complete support (failed undocking, destruction of host) | 0.4.2 |  |
-| Generation of list of targets for "Select ship" abilities for AI | 0.4.2 | AI of Asajj Ventress cannot select targets |
-| Decloack subphase with correct order of decloaking and mobile devices support | 0.4.2 | Use of more than one TIE Phantom per player, Cloaking Device |
-| Upgrades that use two slots | 0.4.2 | Wookiee Commandos, Bomblet Generator |
-| Bombs improvements (mobile UI for template selection, bomb-related ships and upgrades) | 0.4.2 | |
-| Combat UI scale for mobile devices | 0.4.3 ? | |
-| Dual upgrade cards | 0.4.3 ? | Intensity etc |
-| Better info-messages (with images of card-source of message) | 0.4.3 ? | |
+| AIL Support of additional attacks | 0.4.3 |  |
+| Decloack subphase with correct order of decloaking and mobile devices support | 0.4.3 | Use of more than one TIE Phantom per player, Cloaking Device |
+| Distance measurement rework | 0.4.3 | | 
+| Better info-messages (with images of card-source of message) | 0.4.3 | |
+| Better transition between phases/players (with full-screen messages) | 0.4.3 | |
 | Uncancellable dice | 0.4.3 ? | |
-| Models as prefabs (optimization) | ? | |
+| Models as prefabs (optimization) | 0.4.3 | |
+| Conditions without modification of game objects | 0.4.3 | |
 | Highligt sources of triggers | ? | |
-| Distance measurement rework | ? | | 
+| Combat UI scale for mobile devices | 0.4.4 ? | |
 | Asteroid setup subphase | 0.5.0 | | 
 | Debris | 0.5.0 | | 
 
