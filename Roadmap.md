@@ -1,23 +1,23 @@
 # Planned features
-| Feature  | Planned in version | Blocks |
-| ------------- | ------------- | ------ |
-| **Support of two-slot cards** | 0.4.3 |  |
-| **Support of dual cards** | 0.4.3 |  |
-| AI: Support of additional attacks | 0.4.3 |  |
-| Decloack subphase with correct order of decloaking and mobile devices support | 0.4.3 | Use of more than one TIE Phantom per player, Cloaking Device |
-| Distance measurement rework | 0.4.3 | | 
-| Better info-messages (with images of card-source of message) | 0.4.3 | |
-| Better transition between phases/players (with full-screen messages) | 0.4.3 | |
-| Uncancellable dice | 0.4.3 | |
-| Models as prefabs (optimization) | 0.4.3 | |
-| Conditions without modification of game objects | 0.4.3 | |
-| Animation of S-foils | 0.4.3 | |
-| Tractor beam | 0.4.3 ? | |
-| Mods indicator for multiplayer | 0.4.3 ? | |
-| Highligt sources of triggers | ? | |
-| Combat UI scale for mobile devices | 0.4.4 ? | |
-| Asteroid setup subphase | 0.5.0 | | 
-| Debris | 0.5.0 | | 
+| Feature  | Planned in version |
+| ------------- | ------------- |
+| **Support of two-slot cards** | 0.4.3 |
+| **Support of dual cards** | 0.4.3 |
+| AI: Support of additional attacks | 0.4.3 |
+| Decloack subphase with correct order of decloaking and mobile devices support | 0.4.3 |
+| Distance measurement rework | 0.4.3 |
+| Better info-messages (with images of card-source of message) | 0.4.3 |
+| Better transition between phases/players (with full-screen messages) | 0.4.3 |
+| Uncancellable dice | 0.4.3 |
+| Models as prefabs (optimization) | 0.4.3 |
+| Conditions without modification of game objects | 0.4.3 |
+| Animation of S-foils | 0.4.3 |
+| Tractor beam | 0.4.3 ? |
+| Mods indicator for multiplayer | 0.4.3 ? |
+| Highligt sources of triggers | ? |
+| Combat UI scale for mobile devices | 0.4.4 ? |
+| Asteroid setup subphase | 0.5.0 |
+| Debris | 0.5.0 |
 
 # Priority of new cards
 | Pilots | Upgrades |
