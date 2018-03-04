@@ -5,6 +5,7 @@
 Upgrades:
 * Bomblet Generator
 * Intensity
+* Wookiee Commandos
 * Lightning Reflexes
 
 ## Planned / In progress
@@ -18,7 +19,6 @@ Upgrades:
 * Emperor Palpatine
 * Jabba The Hutt
 * Unguided Rockets
-* Wookiee Commandos
 * Lightweight Frame
 * Adaptability
 * Experimental Interface
@@ -26,3 +26,4 @@ Upgrades:
 * Decoy
 * Wingman
 * Zuckuss (crew)
+* Tractor Beam upgrades
