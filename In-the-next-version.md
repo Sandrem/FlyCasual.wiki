@@ -27,3 +27,4 @@ Upgrades:
 * Wingman
 * Zuckuss (crew)
 * Tractor Beam upgrades
+* Captured TIE
