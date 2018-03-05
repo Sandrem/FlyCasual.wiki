@@ -8,6 +8,7 @@ Upgrades:
 * Wookiee Commandos
 * Lightning Reflexes
 * Pivot Wing
+* Captured TIE
 
 ## Planned / In progress
 
@@ -28,4 +29,3 @@ Upgrades:
 * Wingman
 * Zuckuss (crew)
 * Tractor Beam upgrades
-* Captured TIE
