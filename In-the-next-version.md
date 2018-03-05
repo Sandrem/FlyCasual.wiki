@@ -7,6 +7,7 @@ Upgrades:
 * Intensity
 * Wookiee Commandos
 * Lightning Reflexes
+* Pivot Wing
 
 ## Planned / In progress
 
