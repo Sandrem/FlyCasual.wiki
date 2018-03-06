@@ -9,6 +9,7 @@ Upgrades:
 * Lightning Reflexes
 * Pivot Wing
 * Captured TIE
+* Scavenger Crane (Adaptation of another upgrades is still needed)
 
 ## Planned / In progress
 
