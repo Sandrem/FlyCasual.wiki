@@ -4,7 +4,7 @@
 
 **Description:** At the moment not all rules are supported
 
-**Task:** If deployed ship cannot be placed nowhere due to collisions with another ships - it must be destroyed. If host ship is destroyed - docked ship must be deployed, it gains facedown damage card and cannot attack this round.
+**Task:** If deployed ship cannot be placed nowhere due to collisions with another ships - it must be destroyed.
 
 **Blocks:** Correct work of docking rule.
 
@@ -18,26 +18,6 @@
 
 **Blocks:** Decloak on mobile devices. Correct decloak if player has 2+ cloaked ships.
 
-### Upgrades: Upgrades that require two slots
-
-**Prioirity:** Medium
-
-**Description:** Upgrades that require two slots are not supported.
-
-**Task:** Add support of upgrades that require two slots. These upgrades also must support two different slots.
-
-**Blocks:** Emperor Palpatine, Bomblet Generator etc
-
-### UI: Mobile UI for bomb-drop when there are few templates
-
-**Prioirity:** Medium/Low
-
-**Description:** Current UI suport only PC
-
-**Task:** Adapt UI to mobile devices, as in Boost action.
-
-**Blocks:** Correct bomb-drop when there are few templates on mobile devices.
-
 ### UI: Scale of combat UI
 
 **Prioirity:** Low
@@ -48,16 +28,6 @@
 
 **Blocks:** Good UI for mobile devices with high resolution of display.
 
-### Upgrades: Dual upgrades
-
-**Prioirity:** Medium
-
-**Description:** Upgrades that have two sides.
-
-**Task:** Add support of upgrades that have two sides. Select side during setup. Handle discard, flip faceup.
-
-**Blocks:** Intensity, Adaptivity etc
-
 ### UI: Better info-messages
 
 **Prioirity:** Medium
@@ -65,6 +35,16 @@
 **Description:** Current messages are just text on green/red rectangle
 
 **Task:** Change messages to show image and name of card that caused the message. Show something for system messages too.
+
+**Blocks:** Nothing
+
+### UI: Messages about start of subphases
+
+**Prioirity:** Low
+
+**Description:** Player don't see any notifications about start of Combat or Activation
+
+**Task:** Show big centered text "<Phase>".
 
 **Blocks:** Nothing
 
@@ -97,16 +77,6 @@
 **Task:** When mouse hover button of trigger in decision window - highlight ship that caused this trigger.
 
 **Blocks:** Nothing
-
-### Logic: Distance measurement
-
-**Prioirity:** Medium
-
-**Description:** When player selects target, distance is measured by arc-type of primary weapon. If ship's primary weapon is in-arc only, then distance is measured from arc event if you plan to shoot with turret.
-
-**Task:** If ship has both in-arc and outside-arc weapons, when enemy ship is seleted for attack - ask first for what type of shot distance is measured.
-
-**Blocks:** Correct distance measurement for ships that have both in-arc and outside-arc weapon.
 
 ### Rules: Debris
 
@@ -165,16 +135,6 @@
 **Description:** There is no feedback for assigned/spent tokens.
 
 **Task:** Show assigned/spent tokens in the same way as damage is shown
-
-**Blocks:** Nothing
-
-### UI: Notification sound when opponent joins hosted multiplayer game
-
-**Prioirity:** Medium
-
-**Description:** Notification sound when opponent joins hosted multiplayer game - play sound.
-
-**Task:** Add "play sound" to the start of the match on host side.
 
 **Blocks:** Nothing
 
