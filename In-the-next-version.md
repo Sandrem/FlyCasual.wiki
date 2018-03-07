@@ -4,6 +4,7 @@
 
 Upgrades:
 * Bomblet Generator
+* Death Troopers
 * Intensity
 * Wookiee Commandos
 * Lightning Reflexes
@@ -18,7 +19,6 @@ Pilots:
 * Captain Rex
 
 Upgrades:
-* Death Troopers
 * Emperor Palpatine
 * Jabba The Hutt
 * Unguided Rockets
