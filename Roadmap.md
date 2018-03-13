@@ -4,7 +4,7 @@
 | **Support of two-slot cards** | 0.4.3 |
 | **Support of dual cards** | 0.4.3 |
 | AI: Support of additional attacks | 0.4.3 |
-| Decloack subphase with correct order of decloaking and mobile devices support | 0.4.3 |
+| Decloak subphase with correct order of decloaking and mobile devices support | 0.4.3 |
 | Distance measurement rework | 0.4.3 |
 | Better info-messages (with images of card-source of message) | 0.4.3 |
 | Better transition between phases/players (with full-screen messages) | 0.4.3 |
