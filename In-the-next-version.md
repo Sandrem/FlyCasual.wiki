@@ -2,6 +2,9 @@
 
 ## Finished
 
+Pilots:
+* Tarn Mison
+
 Upgrades:
 * Bomblet Generator
 * Death Troopers
@@ -11,6 +14,8 @@ Upgrades:
 * Pivot Wing
 * Captured TIE
 * Scavenger Crane (Adaptation of another upgrades is still needed)
+* R7 Astromech
+
 
 ## Planned / In progress
 
