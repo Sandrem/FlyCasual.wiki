@@ -15,6 +15,7 @@ Upgrades:
 * Captured TIE
 * Scavenger Crane (Adaptation of another upgrades is still needed)
 * R7 Astromech
+* Trick Shot
 
 
 ## Planned / In progress
