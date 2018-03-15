@@ -18,6 +18,7 @@ Upgrades:
 * Trick Shot
 * Jyn Erso
 * Operations Specialist
+* Systems Officer
 
 ## Planned / In progress
 
