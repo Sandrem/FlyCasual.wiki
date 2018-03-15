@@ -17,7 +17,7 @@ Upgrades:
 * R7 Astromech
 * Trick Shot
 * Jyn Erso
-
+* Operations Specialist
 
 ## Planned / In progress
 
