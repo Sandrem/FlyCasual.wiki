@@ -28,6 +28,7 @@ Pilots:
 * Captain Rex
 
 Upgrades:
+* Calculation
 * Emperor Palpatine
 * Jabba The Hutt
 * Unguided Rockets
