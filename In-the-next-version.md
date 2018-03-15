@@ -4,6 +4,7 @@
 
 Pilots:
 * Tarn Mison
+* Tomax Bren
 
 Upgrades:
 * Bomblet Generator
