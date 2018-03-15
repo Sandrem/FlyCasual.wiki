@@ -16,6 +16,7 @@ Upgrades:
 * Scavenger Crane (Adaptation of another upgrades is still needed)
 * R7 Astromech
 * Trick Shot
+* Jyn Erso
 
 
 ## Planned / In progress
