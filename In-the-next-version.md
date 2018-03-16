@@ -21,6 +21,7 @@ Upgrades:
 * Jyn Erso
 * Operations Specialist
 * Systems Officer
+* Calculation 
 
 ## Planned / In progress
 
@@ -29,7 +30,6 @@ Pilots:
 * Captain Rex
 
 Upgrades:
-* Calculation
 * Emperor Palpatine
 * Jabba The Hutt
 * Unguided Rockets
