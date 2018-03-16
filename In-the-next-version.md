@@ -22,6 +22,7 @@ Upgrades:
 * Operations Specialist
 * Systems Officer
 * Calculation 
+* Adaptability
 
 ## Planned / In progress
 
@@ -34,7 +35,6 @@ Upgrades:
 * Jabba The Hutt
 * Unguided Rockets
 * Lightweight Frame
-* Adaptability
 * Experimental Interface
 * Daredevil
 * Decoy
