@@ -23,6 +23,8 @@ Upgrades:
 * Systems Officer
 * Calculation 
 * Adaptability
+* Electronic Baffle
+* Rage
 
 ## Planned / In progress
 
