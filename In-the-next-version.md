@@ -3,6 +3,8 @@
 ## Finished
 
 Pilots:
+* Ketsu Onyo
+* Unkar Plutt
 * Tarn Mison
 * Tomax Bren
 * "Deathfire"
@@ -27,6 +29,14 @@ Upgrades:
 * Rage
 * Emperor Palpatine
 * Lightweight Frame
+* "Heavy Scyk" Interceptor
+* "Light Scyk" Interceptor
+* Autoblaster
+* Autoblaster Turret
+* Boba Fett (Crew)
+* Tractor Beam
+* Spacetug Tractor Array
+* Shadow Caster
 
 ## Planned / In progress
 
@@ -42,4 +52,3 @@ Upgrades:
 * Decoy
 * Wingman
 * Zuckuss (crew)
-* Tractor Beam upgrades
