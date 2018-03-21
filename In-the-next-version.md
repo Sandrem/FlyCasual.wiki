@@ -25,6 +25,8 @@ Upgrades:
 * Adaptability
 * Electronic Baffle
 * Rage
+* Emperor Palpatine
+* Lightweight Frame
 
 ## Planned / In progress
 
@@ -33,10 +35,8 @@ Pilots:
 * Captain Rex
 
 Upgrades:
-* Emperor Palpatine
 * Jabba The Hutt
 * Unguided Rockets
-* Lightweight Frame
 * Experimental Interface
 * Daredevil
 * Decoy
