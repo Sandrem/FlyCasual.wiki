@@ -17,7 +17,7 @@ Upgrades:
 * Lightning Reflexes
 * Pivot Wing
 * Captured TIE
-* Scavenger Crane (Adaptation of another upgrades is still needed)
+* Scavenger Crane
 * R7 Astromech
 * Trick Shot
 * Jyn Erso
