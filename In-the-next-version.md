@@ -37,6 +37,8 @@ Upgrades:
 * Tractor Beam
 * Spacetug Tractor Array
 * Shadow Caster
+* Vaksai
+* Pulsed Ray Shield
 
 ## Planned / In progress
 
