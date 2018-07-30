@@ -1,8 +1,6 @@
 # Introduction
 This page includes information for developers to contribute to this project.
 
-## IMPORTANT: You need latest beta version of Unity to work with project
-
 ## Gameplay Components
 * [[Abilities]]
 * [[Actions]]
