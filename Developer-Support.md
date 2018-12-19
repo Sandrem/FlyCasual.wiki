@@ -30,6 +30,3 @@ This page includes information for developers to contribute to this project.
 * [[DiceRerollManager]]
 * [[Ship Shot Distance Information]]
 * [[Ship Distance Information]]
-
-## Plans
-* [[Features]]
