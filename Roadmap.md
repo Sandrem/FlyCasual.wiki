@@ -19,6 +19,6 @@
 | Feature | Description | Priority |
 | --- | --- | --- |
 | Auto-resolve all triggers | If there are few triggers and order is not relevant, show "Auto" button to resolve them all one by one | Medium |
-| Highligh sources of triggers | If there are few triggers, if mouse is hovered over button - show what source of this trigger. (Useful, for example, if you have few pilots with same name and each of them spawns own trigger, like Glitterstim activation) |
+| Highligh sources of triggers | If there are few triggers, if mouse is hovered over button - show what source of this trigger. (Useful, for example, if you have few pilots with same name and each of them spawns own trigger, like Glitterstim activation) | Medium |
 
 
