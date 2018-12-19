@@ -1,4 +1,3 @@
-# Planned Features
-| Feature | Priority | Planned in version |
+| Feature | Description | Priority |
 | --- | --- | --- |
-| 1 | 2| 3 |
+| Full support of asteroids and debris | Support of debris. More of available asteroids. UI in squad builder to select them for a battle | High |
