@@ -18,6 +18,14 @@
 | More avatars | Add more cards as sources for player customization | High |
 | Option to show tokens above ships | Optional, can be toggled during battle | Medium |
 | Red maneuvers whil stressed | Current UI shows red maneuvers while pilot is stressed when CTRL is held. Change to always show red maneuvers, but show "Warning: Pilot is stressed!" above that window if needed | Medium |
+| Formation | AI will setup ship in formation and will try to keep it (like in HotAC) | Low |
+
+# Campaign
+| Feature | Description | Priority |
+| --- | --- | --- |
+| Survival mode | Endless battle versus waves of reinforcements | Medium |
+| Missions | Mission will be defined in json-files, so community can create own missions | Medium |
+| Campaign mode | Choose ships, gain experince points, spend them on upgrades and new skills, like in HotAC campaign | Low |
 
 # Engine
 | Feature | Description | Priority |
