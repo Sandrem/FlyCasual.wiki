@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | Barrel Roll, Boost, Decloak | AI cannot perform reposition actions at the moment | High |
 | Plan two turns ahead | AI can perform a safe maneuver, but all next maneuvers will cause it to fly off the board. | High |
+| If your ship is not moved yet, use simple prediction of it's next position | For example, AI plans his maneuver like your ship plans to perform "2 straight" maneuver | Medium |
 
 # UI
 | Feature | Description | Priority |
