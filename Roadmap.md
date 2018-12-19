@@ -1,42 +1,9 @@
-# Core Rules
-| Feature | Description | Priority |
+| Version | Description | When |
 | --- | --- | --- |
-| Full support of asteroids and debris | Support of debris. More of available asteroids. UI in squad builder to select them for a battle | High |
-| Better obstruction check | In the current version obstruction is checked only from one point to another nearest point. If there are few lines can be used (parallel positions of ships) - only one line is checked instead of all of them | Medium |
-| Manually select what dice results you want to modify | In the current version dice modifications like Focus or Evade auto-choose a die | Low |
+| 0.7.1 | More of SE Wave 2 content | End of December |
+| 0.8.0 | | End of January |
+| 0.9.0 | | End of February |
+| 1.0 | All SE content | When will be ready |
+| 1.1 | First version of campaign, small and simple | |
 
-# AI
-| Feature | Description | Priority |
-| --- | --- | --- |
-| Barrel Roll, Boost, Decloak | AI cannot perform reposition actions at the moment | High |
-| Plan two turns ahead | AI can perform a safe maneuver, but all next maneuvers will cause it to fly off the board. | High |
-| If your ship is not moved yet, AI will use a simple prediction of it's next position | For example, AI plans his maneuver like your ship plans to perform "2 straight" maneuver | Medium |
-| Advanced AI | AI that uses advantage of digital version of the game instead of board game friedly logic of HotAC AI | Low |
-
-# UI
-| Feature | Description | Priority |
-| --- | --- | --- |
-| More avatars | Add more cards as sources for player customization | High |
-| Option to show tokens above ships | Optional, can be toggled during battle | Medium |
-| Red maneuvers whil stressed | Current UI shows red maneuvers while pilot is stressed when CTRL is held. Change to always show red maneuvers, but show "Warning: Pilot is stressed!" above that window if needed | Medium |
-| Formation | AI will setup ship in formation and will try to keep it (like in HotAC) | Low |
-
-# Campaign
-| Feature | Description | Priority |
-| --- | --- | --- |
-| Survival mode | Endless battle versus waves of reinforcements | Medium |
-| Missions | Mission will be defined in json-files, so community can create own missions | Medium |
-| Campaign mode | Choose ships, gain experince points, spend them on upgrades and new skills, like in HotAC campaign | Low |
-
-# Engine
-| Feature | Description | Priority |
-| --- | --- | --- |
-| Auto-resolve all triggers | If there are few triggers and order is not relevant, show "Auto" button to resolve them all one by one | Medium |
-| Highligh sources of triggers | If there are few triggers, if mouse is hovered over button - show what source of this trigger. (Useful, for example, if you have few pilots with same name and each of them spawns own trigger, like Glitterstim activation) | Medium |
-| Cost and upgrade bar of ship from official squad builder | If cost or upgrade bar of card will be changed - it will be changed in the game without need to wait and download an update of the game | Low |
-
-# For developers
-| Feature | Description | Priority |
-| --- | --- | --- |
-| Better token images | Use any image for token, without modifying of UI prefabs | Low |
 
