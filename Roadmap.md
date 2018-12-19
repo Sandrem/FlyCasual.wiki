@@ -5,6 +5,7 @@
 | 0.9.0 | All SE pilots | End of February |
 | 1.0 | All SE content | Spring ? |
 | 1.1 | First steps on campaign development, like survival mode or missions) | Summer ? |
+| ... | ... | ... |
 | 2.0 | Campaign | Winter ? |
 
 
