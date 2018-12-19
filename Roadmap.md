@@ -26,5 +26,5 @@
 # For developers
 | Feature | Description | Priority |
 | --- | --- | --- |
-| Better token images | Use any image for token, without modifying of UI prefabs |
+| Better token images | Use any image for token, without modifying of UI prefabs | Low |
 
