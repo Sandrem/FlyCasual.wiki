@@ -2,4 +2,4 @@
 
 [[Roadmap]]
 
-[[Features]]
+[[Planned Features]]
