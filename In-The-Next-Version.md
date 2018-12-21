@@ -1,31 +1,31 @@
 ## Pilots
 
-TIE/FO: Lieutenant Rivas, TN-3465
+**TIE/FO:** Lieutenant Rivas, TN-3465
 
-T-70 X-wing: Lieutenant Bastian, Jessika Pava, Jaycris Tubbs
+**T-70 X-wing:** Lieutenant Bastian, Jessika Pava, Jaycris Tubbs
 
-Upsilon Shuttle: Captain Cardinal, Petty Office Thanisson, Lieutenant Dormitz
+**Upsilon Shuttle:** Captain Cardinal, Petty Office Thanisson, Lieutenant Dormitz
 
-RZ-2 A-wing: Zari Bangel, Tallissan Lintra
+**RZ-2 A-wing:** Zari Bangel, Tallissan Lintra
 
-Scavenged YT-1300: Han Solo
+**Scavenged YT-1300:** Han Solo
 
-Modified TIE/ln Flighter: Overseer Yushyn
+**Modified TIE/ln Flighter:** Overseer Yushyn
 
 ## Upgrades
 
-Astromechs: R2-HA 
+**Astromechs:** R2-HA 
 
-Gunners: Finn, Rey, Special Forces Gunner
+**Gunners:** Finn, Rey, Special Forces Gunner
 
-Crew: Captain Phasma, Han Solo (Resistance), Rose Tico, Hera Syndulla, Emperor Palpatine, Gonk, Cad Bane, Ciena Ree
+**Crew:** Captain Phasma, Han Solo (Resistance), Rose Tico, Hera Syndulla, Emperor Palpatine, Gonk, Cad Bane, Ciena Ree
 
-Titles: "Black One", Rey's Falcon
+**Titles:** "Black One", Rey's Falcon
 
-Missiles: Ion Missiles
+**Missiles:** Ion Missiles
 
-Configurations: Integrated S-Foils
+**Configurations:** Integrated S-Foils
 
-Bombs: Bomblet Generator, Proximity Mines
+**Bombs:** Bomblet Generator, Proximity Mines
 
-Modifications: Electronic Baffle
+**Modifications:** Electronic Baffle
