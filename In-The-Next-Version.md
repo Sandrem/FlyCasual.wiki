@@ -18,9 +18,9 @@
 
 **Gunners:** Finn, Rey, Special Forces Gunner
 
-**Crew:** Captain Phasma, Han Solo (Resistance), Rose Tico, Hera Syndulla, Emperor Palpatine, Gonk, Cad Bane, Ciena Ree, Grand Inquisitor
+**Crew:** Captain Phasma, Han Solo (Resistance), Rose Tico, Hera Syndulla, Emperor Palpatine, Gonk, Cad Bane, Ciena Ree, Grand Inquisitor, Unkar Plutt
 
-**Titles:** "Black One", Rey's Falcon
+**Titles:** "Black One", Rey's Falcon, Dauntless
 
 **Missiles:** Ion Missiles
 
