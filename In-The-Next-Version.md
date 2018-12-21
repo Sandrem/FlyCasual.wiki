@@ -14,4 +14,18 @@ Modified TIE/ln Flighter: Overseer Yushyn
 
 ## Upgrades
 
-Finn (Gunner), R2-HA, Captain Phasma, Han Solo (Resistance Crew), Rose Tico (Crew), Hera Syndulla (Crew), Rey (Gunner), "Black One", Ion Missiles, Electronic Baffle, Rey's Falcon, Emperor Palpatine, Gonk, Integrated S-Foils, Special Forces Gunner, Bomblet Generator, Proximity Mines, Cad Bane.
+Astromechs: R2-HA 
+
+Gunners: Finn, Rey, Special Forces Gunner
+
+Crew: Captain Phasma, Han Solo (Resistance), Rose Tico, Hera Syndulla, Emperor Palpatine, Gonk, Cad Bane, Ciena Ree
+
+Titles: "Black One", Rey's Falcon
+
+Missiles: Ion Missiles
+
+Configurations: Integrated S-Foils
+
+Bombs: Bomblet Generator, Proximity Mines
+
+Modifications: Electronic Baffle
