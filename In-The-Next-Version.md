@@ -18,7 +18,7 @@
 
 **Gunners:** Finn, Rey, Special Forces Gunner
 
-**Crew:** Captain Phasma, Han Solo (Resistance), Rose Tico, Hera Syndulla, Emperor Palpatine, Gonk, Cad Bane, Ciena Ree
+**Crew:** Captain Phasma, Han Solo (Resistance), Rose Tico, Hera Syndulla, Emperor Palpatine, Gonk, Cad Bane, Ciena Ree, Grand Inquisitor
 
 **Titles:** "Black One", Rey's Falcon
 
