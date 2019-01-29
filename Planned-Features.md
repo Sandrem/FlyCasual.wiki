@@ -9,9 +9,7 @@
 | Feature | Description | Priority |
 | --- | --- | --- |
 | Barrel Roll, Boost, Decloak | AI cannot perform reposition actions at the moment | High |
-| Plan two turns ahead | AI can perform a safe maneuver, but all next maneuvers will cause it to fly off the board. | High |
-| If your ship is not moved yet, AI will use a simple prediction of it's next position | For example, AI plans his maneuver like your ship plans to perform "2 straight" maneuver | Medium |
-| Advanced AI | AI that uses advantage of digital version of the game instead of board game friedly logic of HotAC AI | Low |
+| AI uses formation during setup | | Medium |
 
 # UI
 | Feature | Description | Priority |
