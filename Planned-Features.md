@@ -10,15 +10,14 @@
 | Feature | Description | Priority |
 | --- | --- | --- |
 | Barrel Roll, Boost, Decloak | AI cannot perform reposition actions at the moment | High |
-| AI uses formation during setup | | Medium |
+| Formation | AI will setup ship in formation and will try to keep it (like in HotAC) | Low |
 
 # UI
 | Feature | Description | Priority |
 | --- | --- | --- |
 | More avatars | Add more cards as sources for player customization | High |
 | Option to show tokens above ships | Optional, can be toggled during battle | Medium |
-| Red maneuvers whil stressed | Current UI shows red maneuvers while pilot is stressed when CTRL is held. Change to always show red maneuvers, but show "Warning: Pilot is stressed!" above that window if needed | Medium |
-| Formation | AI will setup ship in formation and will try to keep it (like in HotAC) | Low |
+| Red maneuvers while stressed | Current UI shows red maneuvers while pilot is stressed when CTRL is held. Change to always show red maneuvers, but show "Warning: Pilot is stressed!" above that window if needed | Medium |
 
 # Campaign
 | Feature | Description | Priority |
