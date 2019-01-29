@@ -18,6 +18,7 @@
 | More avatars | Add more cards as sources for player customization | High |
 | Option to show tokens above ships | Optional, can be toggled during battle | Medium |
 | Red maneuvers while stressed | Current UI shows red maneuvers while pilot is stressed when CTRL is held. Change to always show red maneuvers, but show "Warning: Pilot is stressed!" above that window if needed | Medium |
+| Move popups | Popups move over buttons. Move them to left-bottom corner, for example | Medium |
 
 # Campaign
 | Feature | Description | Priority |
