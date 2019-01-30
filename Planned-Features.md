@@ -4,7 +4,7 @@
 | Full support of asteroids and debris | Support of debris. More of available asteroids. UI in squad builder to select them for a battle | High |
 | Better obstruction check | In the current version obstruction is checked only from one point to another nearest point. If there are few lines can be used (parallel positions of ships) - only one line is checked instead of all of them | Medium |
 | Manually select what dice results you want to modify | In the current version dice modifications like Focus or Evade auto-choose a die | Low |
-| Parallel planning phase | | high |
+| Parallel planning phase | | High |
 
 # AI
 | Feature | Description | Priority |
@@ -19,6 +19,7 @@
 | Option to show tokens above ships | Optional, can be toggled during battle | Medium |
 | Red maneuvers while stressed | Current UI shows red maneuvers while pilot is stressed when CTRL is held. Change to always show red maneuvers, but show "Warning: Pilot is stressed!" above that window if needed | Medium |
 | Move popups | Popups move over buttons. Move them to left-bottom corner, for example | Medium |
+| Show ship dials in squad builder | | Medium |
 
 # Campaign
 | Feature | Description | Priority |
