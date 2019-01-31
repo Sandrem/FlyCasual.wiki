@@ -6,6 +6,7 @@
 | Manually select what dice results you want to modify | In the current version dice modifications like Focus or Evade auto-choose a die | Low |
 | Parallel planning phase | | High |
 | Tallon roll should allow multiple positions | Similar to barrel roll | Medium |
+| Support of activations on Initiative 0/7 | | High |
 
 # AI
 | Feature | Description | Priority |
