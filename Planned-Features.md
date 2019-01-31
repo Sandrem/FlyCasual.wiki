@@ -39,6 +39,7 @@
 | Auto-resolve all triggers | If there are few triggers and order is not relevant, show "Auto" button to resolve them all one by one | Medium |
 | Highligh sources of triggers | If there are few triggers, if mouse is hovered over button - show what source of this trigger. (Useful, for example, if you have few pilots with same name and each of them spawns own trigger, like Glitterstim activation) | Medium |
 | Cost and upgrade bar of ship from official squad builder | If cost or upgrade bar of card will be changed - it will be changed in the game without need to wait and download an update of the game | Low |
+| Don't show subphases that don't have any effects | Don't display the phase name when events are subscribed to phases but only when triggers are registered.| Medium |
 
 # For developers
 | Feature | Description | Priority |
