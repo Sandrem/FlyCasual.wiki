@@ -23,6 +23,7 @@
 | Show ship dials in squad builder | | Medium |
 | Smaller UI for large screens | | Medium |
 | SE : Stop asking for focus/force without appropriate dice roll| | Medium |
+| Log of actions / messages | | Medium |
 
 # Campaign
 | Feature | Description | Priority |
