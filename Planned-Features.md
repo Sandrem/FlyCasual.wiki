@@ -24,6 +24,7 @@
 | Smaller UI for large screens | | Medium |
 | SE : Stop asking for focus/force without appropriate dice roll| | Medium |
 | Log of actions / messages | | Medium |
+| Add a glowing line from ability source to mouse pointer/target | | Medium |
 
 # Campaign
 | Feature | Description | Priority |
