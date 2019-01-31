@@ -22,6 +22,7 @@
 | Move popups | Popups move over buttons. Move them to left-bottom corner, for example | Medium |
 | Show ship dials in squad builder | | Medium |
 | Smaller UI for large screens | | Medium |
+| SE : Stop asking for focus/force without appropriate dice roll| | Medium |
 
 # Campaign
 | Feature | Description | Priority |
