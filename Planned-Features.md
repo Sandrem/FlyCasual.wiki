@@ -5,6 +5,7 @@
 | Better obstruction check | In the current version obstruction is checked only from one point to another nearest point. If there are few lines can be used (parallel positions of ships) - only one line is checked instead of all of them | Medium |
 | Manually select what dice results you want to modify | In the current version dice modifications like Focus or Evade auto-choose a die | Low |
 | Parallel planning phase | | High |
+| Tallon roll should allow multiple positions | Similar to barrel roll | Medium |
 
 # AI
 | Feature | Description | Priority |
