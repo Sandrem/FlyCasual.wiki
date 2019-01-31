@@ -3,3 +3,4 @@ These features are requested by players. They have low chance to be added in the
 1) Make the dice roll animation optional
 2) Hold space to increase animation speed
 3) Request for LAN connections NOT connected to internet
+4) Add support of ultra wide screens ([example](https://github.com/Sandrem/FlyCasual/issues/929))
