@@ -19,11 +19,9 @@
 | --- | --- | --- |
 | More avatars | Add more cards as sources for player customization | High |
 | Option to show tokens above ships | Optional, can be toggled during battle | Medium |
-| Red maneuvers while stressed | Current UI shows red maneuvers while pilot is stressed when CTRL is held. Change to always show red maneuvers, but show "Warning: Pilot is stressed!" above that window if needed | Medium |
 | Move popups | Popups move over buttons. Move them to left-bottom corner, for example | High|
 | Show ship dials in squad builder | | Medium |
 | Smaller UI for large screens | | Medium |
-| SE : Stop asking for focus/force without appropriate dice roll| | Medium |
 | Log of actions / messages | | Medium |
 | Add a glowing line from ability source to mouse pointer/target | | Medium |
 
