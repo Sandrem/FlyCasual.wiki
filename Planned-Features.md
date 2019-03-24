@@ -13,6 +13,7 @@
 | --- | --- | --- |
 | Barrel Roll, Boost, Decloak | AI cannot perform reposition actions at the moment | High |
 | Formation | AI will setup ship in formation and will try to keep it (like in HotAC) | High |
+| Bombs|  | High |
 
 # UI
 | Feature | Description | Priority |
