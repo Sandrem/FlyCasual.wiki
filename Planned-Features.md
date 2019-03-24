@@ -8,6 +8,7 @@
 | Tallon roll should allow multiple positions | Similar to barrel roll | Medium |
 | Support of activations on Initiative 0/7 | | High |
 | Setup of large ships | | Low |
+| Lock action should allow selection of friendly ships and obstacles | | Low |
 
 # AI
 | Feature | Description | Priority |
