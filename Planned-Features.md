@@ -15,6 +15,7 @@
 | Formation | AI will setup ship in formation and will try to keep it (like in HotAC) | High |
 | Bombs|  | High |
 | Target Lock action | | Very High |
+| Adaptive Ailerons | | Low |
 
 # UI
 | Feature | Description | Priority |
