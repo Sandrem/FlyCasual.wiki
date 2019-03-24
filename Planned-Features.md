@@ -7,6 +7,7 @@
 | Parallel planning phase | | High |
 | Tallon roll should allow multiple positions | Similar to barrel roll | Medium |
 | Support of activations on Initiative 0/7 | | High |
+| Setup of large ships | | Low |
 
 # AI
 | Feature | Description | Priority |
