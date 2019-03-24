@@ -24,6 +24,7 @@
 | Smaller UI for large screens | | Medium |
 | Log of actions / messages | | Medium |
 | Add a glowing line from ability source to mouse pointer/target | | Medium |
+| Dice modification for "Check" dice rolls | | Medium |
 
 # Campaign
 | Feature | Description | Priority |
