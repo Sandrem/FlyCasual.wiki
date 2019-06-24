@@ -1,10 +1,9 @@
 | Version | Description | When |
 | --- | --- | --- |
-| 0.8.0 | Asteroids and Debris, AI improvements (Barrel Roll, Boost), UI improvements | End of March? |
-| 0.9.0 | All SE pilots (Waves 1-2) | Spring ? |
-| 1.0 | All SE content (Waves 1-2) | Spring ??? |
-| 1.1 | First steps on campaign development, like survival mode or missions) | Summer ??? |
-| ... | ... | ... |
-| 2.0 | Campaign | Winter ??? |
+| 0.9.1 | All Wave 2 content | End of June |
+| 0.9.2 | All Wave 3 content | End of July ? |
+| 0.9.3 | All Wave 4 content| End of August ?? |
+| 1.0 | All content | End of September ??? |
+| 1.1 | First steps on campaign development, like survival mode or missions) | Autumn ??? |
 
 
