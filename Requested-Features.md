@@ -9,3 +9,4 @@ These features are requested by players. They have low chance to be added in the
 7) Inform player if no available targets for attack in range
 8) Android Device with Screen Notch blocks view of player ships
 9) The skip button needs a confirm if ships have not yet shot
+10) "Copy" during squad building should not cop limited cards
