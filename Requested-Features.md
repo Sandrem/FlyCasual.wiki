@@ -5,3 +5,4 @@ These features are requested by players. They have low chance to be added in the
 3) Request for LAN connections NOT connected to internet
 4) FE: AI uses focus/evade VS TLT when it would provide no benefit
 5) Options for 1, 2 or 3 pegs high, and different color bases
+6) A scroll bar would be helpful for loading squads
