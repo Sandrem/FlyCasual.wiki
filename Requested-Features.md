@@ -7,3 +7,4 @@ These features are requested by players. They have low chance to be added in the
 5) Options for 1, 2 or 3 pegs high, and different color bases
 6) A scroll bar would be helpful for loading squads
 7) Inform player if no available targets for attack in range
+8) Android Device with Screen Notch blocks view of player ships
