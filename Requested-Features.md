@@ -8,3 +8,4 @@ These features are requested by players. They have low chance to be added in the
 6) A scroll bar would be helpful for loading squads
 7) Inform player if no available targets for attack in range
 8) Android Device with Screen Notch blocks view of player ships
+9) The skip button needs a confirm if ships have not yet shot
