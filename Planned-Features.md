@@ -1,14 +1,11 @@
 # Core Rules
 | Feature | Description | Priority |
 | --- | --- | --- |
-| Full support of asteroids and debris | Support of debris. More of available asteroids. UI in squad builder to select them for a battle | High |
 | Better obstruction check | In the current version obstruction is checked only from one point to another nearest point. If there are few lines can be used (parallel positions of ships) - only one line is checked instead of all of them | Medium |
 | Manually select what dice results you want to modify | In the current version dice modifications like Focus or Evade auto-choose a die | Low |
 | Parallel planning phase | | High |
 | Tallon roll should allow multiple positions | Similar to barrel roll | Medium |
-| Support of activations on Initiative 0/7 | | High |
 | Setup of large ships | | Low |
-| Lock action should allow selection of friendly ships and obstacles | | Low |
 
 # AI
 | Feature | Description | Priority |
@@ -16,15 +13,12 @@
 | Barrel Roll, Boost, Decloak | AI cannot perform reposition actions at the moment | High |
 | Formation | AI will setup ship in formation and will try to keep it (like in HotAC) | High |
 | Bombs|  | High |
-| Target Lock action | | Very High |
 | Adaptive Ailerons | | Low |
 
 # UI
 | Feature | Description | Priority |
 | --- | --- | --- |
 | More avatars | Add more cards as sources for player customization | High |
-| Option to show tokens above ships | Optional, can be toggled during battle | Medium |
-| Move popups | Popups move over buttons. Move them to left-bottom corner, for example | High|
 | Show ship dials in squad builder | | Medium |
 | Smaller UI for large screens | | Medium |
 | Log of actions / messages | | Medium |
@@ -46,8 +40,4 @@
 | Cost and upgrade bar of ship from official squad builder | If cost or upgrade bar of card will be changed - it will be changed in the game without need to wait and download an update of the game | Low |
 | Don't show subphases that don't have any effects | Don't display the phase name when events are subscribed to phases but only when triggers are registered.| Medium |
 
-# For developers
-| Feature | Description | Priority |
-| --- | --- | --- |
-| Better token images | Use any image for token, without modifying of UI prefabs | Low |
 
