@@ -11,3 +11,4 @@ These features are requested by players. They have low chance to be added in the
 9) The skip button needs a confirm if ships have not yet shot
 10) "Copy" during squad building should not cop limited cards
 11) Show bases as semi-transparent if ship is on obstacle
+12) Show lock on obstacle
