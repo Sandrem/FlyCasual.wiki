@@ -13,3 +13,4 @@ These features are requested by players. They have low chance to be added in the
 11) Show bases as semi-transparent if ship is on obstacle
 12) Show lock on obstacle
 13) Score and Time Limit
+14) Make AI better at avoiding obstacles (https://github.com/Sandrem/FlyCasual/issues/1520)
