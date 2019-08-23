@@ -16,3 +16,4 @@ These features are requested by players. They have low chance to be added in the
 14) Make it easier to choose bombs to detonate (https://github.com/Sandrem/FlyCasual/issues/2159)
 15) Allow range measurement from Probe droids (https://github.com/Sandrem/FlyCasual/issues/2170)
 16) Round counter (https://github.com/Sandrem/FlyCasual/issues/2211)
+17) Way to cancel some actions (https://github.com/Sandrem/FlyCasual/issues/2215)
