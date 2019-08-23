@@ -13,7 +13,6 @@ These features are requested by players. They have low chance to be added in the
 11) Show bases as semi-transparent if ship is on obstacle
 12) Show lock on obstacle
 13) Score and Time Limit
-14) Show range in arc when checking range (https://github.com/Sandrem/FlyCasual/issues/1598)
-15) Make it easier to choose bombs to detonate (https://github.com/Sandrem/FlyCasual/issues/2159)
-16) Allow range measurement from Probe droids (https://github.com/Sandrem/FlyCasual/issues/2170)
-17) Round counter (https://github.com/Sandrem/FlyCasual/issues/2211)
+14) Make it easier to choose bombs to detonate (https://github.com/Sandrem/FlyCasual/issues/2159)
+15) Allow range measurement from Probe droids (https://github.com/Sandrem/FlyCasual/issues/2170)
+16) Round counter (https://github.com/Sandrem/FlyCasual/issues/2211)
