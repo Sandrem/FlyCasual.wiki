@@ -1,4 +1,4 @@
-These features are requested by players. They have low chance to be added in the nearest future, but can be added later
+These features are requested by players. They have low chance to be added in the nearest future, but can be added later.
 
 1) Make the dice roll animation optional
 2) Hold space to increase animation speed
@@ -16,3 +16,4 @@ These features are requested by players. They have low chance to be added in the
 14) Show range in arc when checking range (https://github.com/Sandrem/FlyCasual/issues/1598)
 15) Make it easier to choose bombs to detonate (https://github.com/Sandrem/FlyCasual/issues/2159)
 16) Allow range measurement from Probe droids (https://github.com/Sandrem/FlyCasual/issues/2170)
+17) Round counter (https://github.com/Sandrem/FlyCasual/issues/2211)
