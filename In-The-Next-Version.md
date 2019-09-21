@@ -8,5 +8,5 @@
 | Tallon Roll | Support of final position change | High | In Progress |
 | Bug with cached images | Fix wrong size of images in popups | High | |
 | Obstacle selection on mobile devices | | Medium | |
-| Last upgrade | Discord Missles | High | |
+| Last upgrade | Discord Missiles | High | |
 | Rules Refence update | | High | |
