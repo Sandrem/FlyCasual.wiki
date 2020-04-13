@@ -6,6 +6,10 @@
 
 [[Requested Features]]
 
+[[Proposed AI improvements]]
+
+---
+
 [[How to run Fly Casual on MacOS Catalina]]
 
 [[How to play Fly Casual in windowed mode]]
