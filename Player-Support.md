@@ -10,6 +10,8 @@
 
 ---
 
+[[Dice percentages in stats]]
+
 [[How to run Fly Casual on MacOS Catalina]]
 
 [[How to play Fly Casual in windowed mode]]
