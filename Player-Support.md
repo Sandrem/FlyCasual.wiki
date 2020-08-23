@@ -10,7 +10,7 @@
 
 ---
 
-[[Dice percentages in stats]]
+[[Percentages in dice stats]]
 
 [[How to run Fly Casual on MacOS Catalina]]
 
