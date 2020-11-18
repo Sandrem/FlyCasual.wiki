@@ -21,6 +21,7 @@
 | Log of actions / messages | | Medium |
 | Add a glowing line from ability source to mouse pointer/target | | Medium |
 | Dice modification for "Check" dice rolls (example: Han Solo) | | 1.0 |
+| Compact Roster UI| | |
 
 # Campaign
 | Feature | Description | Priority |
