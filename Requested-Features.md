@@ -18,3 +18,4 @@ These features are requested by players. They have low chance to be added in the
 16) Round counter (https://github.com/Sandrem/FlyCasual/issues/2211)
 17) Way to cancel some actions (https://github.com/Sandrem/FlyCasual/issues/2215)
 18) To see what Random Squad is chosen and to have an ability yo change it if is not interested
+19) Tool tips on the upgrade slots to show what type they are
