@@ -19,3 +19,4 @@ These features are requested by players. They have low chance to be added in the
 17) Way to cancel some actions (https://github.com/Sandrem/FlyCasual/issues/2215)
 18) To see what Random Squad is chosen and to have an ability yo change it if is not interested
 19) Tool tips on the upgrade slots to show what type they are
+20) To add a confirmation window if a player tries to exit the system phase without decloaking.
